@@ -1,4 +1,6 @@
 # Alderbank Studio
+<img width="1099" height="740" alt="2026-12-23_07-18" src="https://github.com/user-attachments/assets/f84169f8-e199-41ea-b425-bcc46532841d" />
+
 
 Use the original birch clearing to try a new prop, an art direction or a different walking rhythm. The two launchers share the bundled offline Linux x86-64 runtime. Each has its own saves.
 
