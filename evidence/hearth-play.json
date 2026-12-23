@@ -1,0 +1,255 @@
+{
+  "driver": "offscreen",
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "starting_world_sha256": "ac1c236262a889bdd9aa016e238b06cc2a765af9573e8cbc83e755440617cdc3",
+  "fire": [
+    9,
+    13
+  ],
+  "fishing_water": [
+    15,
+    13
+  ],
+  "quality": 14,
+  "on_stones": {
+    "quality": 14,
+    "exposure": 2
+  },
+  "after_rest": {
+    "quality": 14,
+    "exposure": 6
+  },
+  "supper_energy": 100,
+  "final_tick": 149,
+  "stages": [
+    {
+      "stage": "reopen-early-homestead",
+      "tick": 121,
+      "revision": 103,
+      "position": [
+        9,
+        13
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "move-pointer 600 300",
+        "wheel -1",
+        "wait 8",
+        "key f5"
+      ]
+    },
+    {
+      "stage": "step-off-stones",
+      "tick": 122,
+      "revision": 104,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "double-point 566 469",
+        "settle"
+      ]
+    },
+    {
+      "stage": "feed-wood-from-cabin",
+      "tick": 123,
+      "revision": 105,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "point 714 396",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "walk-to-the-bank",
+      "tick": 129,
+      "revision": 111,
+      "position": [
+        14,
+        13
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "double-point 1083 580",
+        "settle"
+      ]
+    },
+    {
+      "stage": "cast-from-the-bank",
+      "tick": 132,
+      "revision": 112,
+      "position": [
+        14,
+        13
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "point 714 469",
+        "key e",
+        "settle",
+        "move-pointer 12 12",
+        "wait 3",
+        "capture at-the-river.ppm"
+      ]
+    },
+    {
+      "stage": "walk-back-to-the-hearth",
+      "tick": 138,
+      "revision": 118,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "double-point 197 285",
+        "settle"
+      ]
+    },
+    {
+      "stage": "set-catch-on-stones",
+      "tick": 139,
+      "revision": 119,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "point 714 396",
+        "key e",
+        "settle",
+        "move-pointer 12 12",
+        "wait 3",
+        "capture catch-on-stones.ppm"
+      ]
+    },
+    {
+      "stage": "reopen-fish-on-stones",
+      "tick": 139,
+      "revision": 119,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "wait 40"
+      ]
+    },
+    {
+      "stage": "rest-during-roast",
+      "tick": 147,
+      "revision": 121,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "key x",
+        "settle",
+        "key x",
+        "settle",
+        "move-pointer 12 12",
+        "wait 3",
+        "capture hearth-at-rest.ppm"
+      ]
+    },
+    {
+      "stage": "lift-hot-fish",
+      "tick": 148,
+      "revision": 122,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "point 714 396",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "eat-roast-and-save",
+      "tick": 149,
+      "revision": 123,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "point 640 382",
+        "key tab",
+        "key e",
+        "settle",
+        "key f5"
+      ]
+    },
+    {
+      "stage": "reopen-after-supper",
+      "tick": 149,
+      "revision": 123,
+      "position": [
+        9,
+        14
+      ],
+      "inputs": [
+        "resize 1280 800",
+        "wait 4",
+        "wait 40"
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "file": "at-the-river.png",
+      "size": [
+        1280,
+        800
+      ],
+      "rgb_sha256": "d4afd6d6abea4bb884168aa07a8789aeb8aece63a0373a802b2161f424751064",
+      "png_sha256": "f92745bb892ad8d939d15b19a507fc288c5885a5698159e76eef8c77390664c9"
+    },
+    {
+      "file": "catch-on-stones.png",
+      "size": [
+        1280,
+        800
+      ],
+      "rgb_sha256": "4b23d5b50cb0a8017350bc8eb68df527c08cb07f3c767d4f1e7fdb8a4109fa20",
+      "png_sha256": "fd69cabffd85ec1ab6e3071f49f07b3fc39d7489037e965b5627cec509b24536"
+    },
+    {
+      "file": "hearth-at-rest.png",
+      "size": [
+        1280,
+        800
+      ],
+      "rgb_sha256": "32ba5c1e076e1172eebc53273162e95d17526ea3280c5a5a8bbd6fc53de35b6e",
+      "png_sha256": "6ed2a92e20be04e2c9dba58ca63bc75c4e8c52f32562a7861b7a9673bf40bc0f"
+    }
+  ],
+  "final_world_sha256": "829b27e03ec30190d7f7390b58cc7d82587deb13ef14665b4d447e533eb38725"
+}

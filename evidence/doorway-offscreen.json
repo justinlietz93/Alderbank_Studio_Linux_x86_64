@@ -1,0 +1,420 @@
+{
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "elf_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "driver": "offscreen",
+  "protected_directories_empty": [
+    "HOME",
+    "XDG_DATA_HOME",
+    "XDG_CONFIG_HOME",
+    "XDG_STATE_HOME",
+    "XDG_CACHE_HOME",
+    "XDG_RUNTIME_DIR"
+  ],
+  "visits": {
+    "far": {
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 1.7,
+      "gate": [
+        8,
+        14
+      ],
+      "rear_and_side_rejections": 2,
+      "selected_wall_at": "670 377",
+      "side_to_indoor_rest_ticks": 7,
+      "unchanged_stock": {
+        "log": [
+          10,
+          10
+        ]
+      },
+      "loaded_world_sha256": "0640511398e38e5763ff28fd491b312f13a2e29d720442db5e38b432601dca27",
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 51,
+          "revision": 37,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-into-back-wall",
+          "tick": 51,
+          "revision": 37,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key d",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture back-wall.ppm"
+          ]
+        },
+        {
+          "stage": "walk-out-through-front-opening",
+          "tick": 52,
+          "revision": 38,
+          "position": [
+            8,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key a",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture outside.ppm"
+          ]
+        },
+        {
+          "stage": "round-the-outside-corner",
+          "tick": 53,
+          "revision": 39,
+          "position": [
+            9,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 760 533",
+            "settle"
+          ]
+        },
+        {
+          "stage": "reach-the-old-fire-side",
+          "tick": 54,
+          "revision": 40,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 894 506",
+            "settle"
+          ]
+        },
+        {
+          "stage": "try-side-wall-from-without",
+          "tick": 54,
+          "revision": 40,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key w",
+            "settle"
+          ]
+        },
+        {
+          "stage": "select-wall-and-route-to-door",
+          "tick": 61,
+          "revision": 44,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1311 793",
+            "wait 4",
+            "point 670 377",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture inside.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-after-entering",
+          "tick": 61,
+          "revision": 44,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1311 793",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "7d3df362ee5f27486e73d42df53763c0cafc88f0573d1550776162cb78fbe390",
+          "png_sha256": "752ff28609d69bfcd378e20fe3f7f9247e306cb1aa05c17dbc447fbdec49fe33"
+        },
+        {
+          "file": "back-wall.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "7d3df362ee5f27486e73d42df53763c0cafc88f0573d1550776162cb78fbe390",
+          "png_sha256": "752ff28609d69bfcd378e20fe3f7f9247e306cb1aa05c17dbc447fbdec49fe33"
+        },
+        {
+          "file": "outside.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "6f51a9e15d7f695c0fed49922470cbbe51480762515021acd49834158b912b39",
+          "png_sha256": "962454629526255d09619dc0e54026f26c7cdd4050190d0dd8fd42054f0ce49f"
+        },
+        {
+          "file": "inside.png",
+          "size": [
+            1311,
+            793
+          ],
+          "rgb_sha256": "6b7a0146f85525520a87804abc7706e5a97c90a0727a67a022b154813f0e8d1f",
+          "png_sha256": "bd5442c50791cc2a2045f42817967956171dab8dd34b447f8452a3c276fffde9"
+        }
+      ],
+      "final_world_sha256": "5f42ebd9fe9845b6233132b21372b04fb0c5ca212ffd4ec09f5428c05940c754"
+    },
+    "near": {
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 11.5,
+      "gate": [
+        8,
+        14
+      ],
+      "rear_and_side_rejections": 2,
+      "selected_wall_at": "757 345",
+      "side_to_indoor_rest_ticks": 7,
+      "unchanged_stock": {
+        "log": [
+          10,
+          10
+        ]
+      },
+      "loaded_world_sha256": "0640511398e38e5763ff28fd491b312f13a2e29d720442db5e38b432601dca27",
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 51,
+          "revision": 37,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-into-back-wall",
+          "tick": 51,
+          "revision": 37,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key d",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture back-wall.ppm"
+          ]
+        },
+        {
+          "stage": "walk-out-through-front-opening",
+          "tick": 52,
+          "revision": 38,
+          "position": [
+            8,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key a",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture outside.ppm"
+          ]
+        },
+        {
+          "stage": "round-the-outside-corner",
+          "tick": 53,
+          "revision": 39,
+          "position": [
+            9,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 527 885",
+            "settle"
+          ]
+        },
+        {
+          "stage": "reach-the-old-fire-side",
+          "tick": 54,
+          "revision": 40,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 1435 791",
+            "settle"
+          ]
+        },
+        {
+          "stage": "try-side-wall-from-without",
+          "tick": 54,
+          "revision": 40,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "key w",
+            "settle"
+          ]
+        },
+        {
+          "stage": "select-wall-and-route-to-door",
+          "tick": 61,
+          "revision": 44,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1311 793",
+            "wait 4",
+            "point 757 345",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture inside.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-after-entering",
+          "tick": 61,
+          "revision": 44,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1311 793",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "26972f58a38111b7ddbc628a249be2ea350289573bc5a97ff99739f970010e30",
+          "png_sha256": "8d5393d1b7d6bccfb7ab1bd60f4c2e7d974573d9c70ba6cee25829f110dbad11"
+        },
+        {
+          "file": "back-wall.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "26972f58a38111b7ddbc628a249be2ea350289573bc5a97ff99739f970010e30",
+          "png_sha256": "8d5393d1b7d6bccfb7ab1bd60f4c2e7d974573d9c70ba6cee25829f110dbad11"
+        },
+        {
+          "file": "outside.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "a306b5ad08edfd2414f48703db9d5b669585a40acc9b0b297b75f4649ee155cc",
+          "png_sha256": "bbe64c6145d6e66056d1734fd37f8e66c8355f1394415b6ba57e26eda185d853"
+        },
+        {
+          "file": "inside.png",
+          "size": [
+            1311,
+            793
+          ],
+          "rgb_sha256": "2d488e6f21e162a8b00a21103c92509f8ebaedc307136c0296033814df569a50",
+          "png_sha256": "b53f0289ab2814724d5a028535f9eed5a4be1cf88312fd25270aa7818a4293be"
+        }
+      ],
+      "final_world_sha256": "5f42ebd9fe9845b6233132b21372b04fb0c5ca212ffd4ec09f5428c05940c754"
+    }
+  },
+  "native_launches": 16
+}

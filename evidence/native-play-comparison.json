@@ -1,0 +1,15 @@
+{
+  "direct": {
+    "dummy_receipt": "72d74dcf61aafb37681e645ac47c0bf695159af85df2811528c9d03aaef8fec1",
+    "offscreen_receipt": "0758ecb8c2e91bb0ac15b8635c74bbd8c22c6891bfc3d22695b78a7c93627678",
+    "launches_each_driver": 53,
+    "corresponding_rgb_pairs_equal": 19
+  },
+  "door": {
+    "dummy_receipt": "c2d3298bc65118f4240290975f9fb42f46e17871c0af96148bca104e15e8101d",
+    "offscreen_receipt": "79a98ef487d66052cc824370afd53abdb81df3a40ca4f9514cbd72aedaa4c859",
+    "launches_each_driver": 16,
+    "corresponding_rgb_pairs_equal": 8
+  },
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b"
+}

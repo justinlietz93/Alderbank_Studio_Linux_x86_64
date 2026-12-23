@@ -1,0 +1,30 @@
+{
+  "compared": [
+    "offscreen",
+    "dummy"
+  ],
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "save_sha256": "85621ad05fb6cbbb28d150f24eba26544132ce1085a8b772956d6e4ddea976d6",
+  "matching_full_frame_measurements_and_rgb": [
+    {
+      "view": "far",
+      "sha256": "90bf7f2e8f24f631b3663f4c5f32aff35b837c5c1908135785cc10e11a641575"
+    },
+    {
+      "view": "near",
+      "sha256": "3ba8d0b028766fe3aaf6ec54edaec71cc91e3de3549c87c45cb00beac6cc555e"
+    },
+    {
+      "view": "yard",
+      "sha256": "c1959fd667ce148ad91e42abbc967ca0b1696a96f29fd1510233780211cbac38"
+    },
+    {
+      "view": "reverse",
+      "sha256": "137603ce64aee4f21ba473a76a67cde1fa61bc403152b94df1b26206d69e847f"
+    },
+    {
+      "view": "oblique",
+      "sha256": "d2c894beabe7aba794fdcd2233c12565fe6f87b5fbee370da40d12d2be9d3a4d"
+    }
+  ]
+}

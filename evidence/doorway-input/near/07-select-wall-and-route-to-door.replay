@@ -1,0 +1,9 @@
+resize 1311 793
+wait 4
+point 757 345
+key e
+settle
+move-pointer 12 12
+wait 3
+capture inside.ppm
+quit

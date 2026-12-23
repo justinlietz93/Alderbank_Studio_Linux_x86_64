@@ -1,0 +1,5 @@
+resize 1600 900
+wait 4
+double-point 894 506
+settle
+quit

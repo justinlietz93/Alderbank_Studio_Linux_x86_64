@@ -1,0 +1,291 @@
+{
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "elf_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "driver": "offscreen",
+  "starting_world_sha256": "0640511398e38e5763ff28fd491b312f13a2e29d720442db5e38b432601dca27",
+  "old_home": [
+    8,
+    13
+  ],
+  "old_stores": {
+    "log": [
+      10,
+      10
+    ]
+  },
+  "earned_branches": 3,
+  "earned_logs": 6,
+  "new_home": [
+    10,
+    14
+  ],
+  "new_floor_plan": 76707670,
+  "new_entrance_mask": 4,
+  "position_on_reopen": [
+    10,
+    14
+  ],
+  "protected_paths_empty": [
+    "HOME",
+    "XDG_DATA_HOME",
+    "XDG_CONFIG_HOME",
+    "XDG_STATE_HOME",
+    "XDG_CACHE_HOME",
+    "XDG_RUNTIME_DIR"
+  ],
+  "stages": [
+    {
+      "stage": "step-out-and-face-grove",
+      "tick": 51,
+      "revision": 37,
+      "position": [
+        8,
+        13
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "drag 400 260 302 260",
+        "wheel -6",
+        "wait 3",
+        "key f5"
+      ]
+    },
+    {
+      "stage": "walk-to-birch-1",
+      "tick": 56,
+      "revision": 42,
+      "position": [
+        6,
+        16
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "double-point 595 639",
+        "settle"
+      ]
+    },
+    {
+      "stage": "take-branch-1",
+      "tick": 57,
+      "revision": 43,
+      "position": [
+        6,
+        16
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 826 469",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "fell-birch-1",
+      "tick": 60,
+      "revision": 44,
+      "position": [
+        6,
+        16
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 826 469",
+        "key tab",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "walk-to-birch-2",
+      "tick": 62,
+      "revision": 46,
+      "position": [
+        7,
+        17
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "double-point 902 537",
+        "settle"
+      ]
+    },
+    {
+      "stage": "take-branch-2",
+      "tick": 63,
+      "revision": 47,
+      "position": [
+        7,
+        17
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 775 469",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "fell-birch-2",
+      "tick": 66,
+      "revision": 48,
+      "position": [
+        7,
+        17
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 775 469",
+        "key tab",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "walk-to-birch-3",
+      "tick": 68,
+      "revision": 50,
+      "position": [
+        8,
+        18
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "double-point 902 537",
+        "settle"
+      ]
+    },
+    {
+      "stage": "take-branch-3",
+      "tick": 69,
+      "revision": 51,
+      "position": [
+        8,
+        18
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 825 444",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "fell-birch-3",
+      "tick": 72,
+      "revision": 52,
+      "position": [
+        8,
+        18
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 825 444",
+        "key tab",
+        "key e",
+        "settle"
+      ]
+    },
+    {
+      "stage": "bring-timber-to-clearing",
+      "tick": 79,
+      "revision": 59,
+      "position": [
+        11,
+        14
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "double-point 1107 282",
+        "settle"
+      ]
+    },
+    {
+      "stage": "raise-second-cabin",
+      "tick": 81,
+      "revision": 60,
+      "position": [
+        11,
+        14
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "point 698 486",
+        "key e",
+        "settle",
+        "key f5",
+        "move-pointer 12 12",
+        "wait 3",
+        "capture standing.ppm"
+      ]
+    },
+    {
+      "stage": "enter-the-new-room",
+      "tick": 84,
+      "revision": 63,
+      "position": [
+        10,
+        14
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "double-point 698 486",
+        "settle"
+      ]
+    },
+    {
+      "stage": "rest-inside",
+      "tick": 88,
+      "revision": 64,
+      "position": [
+        10,
+        14
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "key x",
+        "settle",
+        "key f5"
+      ]
+    },
+    {
+      "stage": "reopen-two-homes",
+      "tick": 88,
+      "revision": 64,
+      "position": [
+        10,
+        14
+      ],
+      "inputs": [
+        "resize 1600 900",
+        "wait 4",
+        "wait 40"
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "file": "standing.png",
+      "size": [
+        1600,
+        900
+      ],
+      "rgb_sha256": "c48715493df1477f9b0eef361ca9290817ca6abaa472b59f32017d6d12028399",
+      "png_sha256": "03fd8c0683198c2cc3b02237f2e8ab87c7b6044eb2a4d61b0f83d26aff82c225"
+    }
+  ],
+  "final_world_sha256": "64696442f42e5d7edc4e056c4d29efd622a2d819716edeb4aa1060b950a9c77d"
+}

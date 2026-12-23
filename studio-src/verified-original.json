@@ -1,0 +1,59 @@
+{
+  "original": "Earthmire_Alderbank_World_Scale_Linux_x86_64_20261210.zip",
+  "sha256": "373bb8df9c63d2152b38da69cafc1a1d2de5532b1e891c8cfd3588d65e11eaaa",
+  "manifest_entries_verified": 236,
+  "environment": "Linux x86-64. GCC/G++ 14.2.0. SDL software renderer in offscreen and dummy drivers. No physical desktop or hardware input test.",
+  "verified_original_files_against_fresh_execution": {
+    "Earthmire": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+    "bin/earthmire": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+    "evidence/runtime.json": "8ffef844313774b04bdb1f3474371856f48a939b50a9a567167e096dc1d3c754",
+    "evidence/portable-storage.json": "cfa728cef1356fac565cea4076dbbe658365313340d18436ada48ca63c8e7d4d",
+    "evidence/direct-play-offscreen.json": "0758ecb8c2e91bb0ac15b8635c74bbd8c22c6891bfc3d22695b78a7c93627678",
+    "evidence/doorway-offscreen.json": "79a98ef487d66052cc824370afd53abdb81df3a40ca4f9514cbd72aedaa4c859",
+    "evidence/views/scale-frames.json": "c329078247d276162f34c1fbe72b44b239ff116605ab66096f9ca81e0da879ab",
+    "evidence/views/settlement-scale-world.json": "85621ad05fb6cbbb28d150f24eba26544132ce1085a8b772956d6e4ddea976d6",
+    "evidence/views/far/far.png": "8ce5a741d427063aa38b58296dd1d1a8a00521faf0319f8a1cc4597c257b1aeb",
+    "evidence/views/near/near.png": "8a00e0584058c83c99b7516b39b20ac5891e9048fe3dcf9c51cc1120c4fcbe96",
+    "evidence/views/yard/yard.png": "b1d2051dafe92a2a47e1171502d97e155830d59a63e5384387f7e50bfb8c4b3b",
+    "evidence/views/reverse/reverse.png": "880b54a9de000a53b754f9027ff1c7a73fac99e94ee9e60b51bd4b91a6c3d982",
+    "evidence/views/oblique/oblique.png": "5e435c53aabfb69c67b233891fed948fa81ab578c20986bedde78a76bb93f0eb"
+  },
+  "make_verify": "pass",
+  "direct_play_offscreen_launches": 53,
+  "doorway_offscreen_launches": 16,
+  "portable_storage_scenarios": 28,
+  "camera_views": [
+    {
+      "name": "far",
+      "view": "view1 -0.88660183660255165 0.62 1.7 1",
+      "capture_sha256": "8ce5a741d427063aa38b58296dd1d1a8a00521faf0319f8a1cc4597c257b1aeb",
+      "rgb_sha256": "90bf7f2e8f24f631b3663f4c5f32aff35b837c5c1908135785cc10e11a641575"
+    },
+    {
+      "name": "near",
+      "view": "view1 -0.88660183660255165 0.62 11.5 1",
+      "capture_sha256": "8a00e0584058c83c99b7516b39b20ac5891e9048fe3dcf9c51cc1120c4fcbe96",
+      "rgb_sha256": "3ba8d0b028766fe3aaf6ec54edaec71cc91e3de3549c87c45cb00beac6cc555e"
+    },
+    {
+      "name": "yard",
+      "view": "view1 -0.88660183660255165 0.62 2.3650000000000002 1",
+      "capture_sha256": "b1d2051dafe92a2a47e1171502d97e155830d59a63e5384387f7e50bfb8c4b3b",
+      "rgb_sha256": "c1959fd667ce148ad91e42abbc967ca0b1696a96f29fd1510233780211cbac38"
+    },
+    {
+      "name": "reverse",
+      "view": "view1 2.2493981633974482 0.62 1.7 1",
+      "capture_sha256": "880b54a9de000a53b754f9027ff1c7a73fac99e94ee9e60b51bd4b91a6c3d982",
+      "rgb_sha256": "137603ce64aee4f21ba473a76a67cde1fa61bc403152b94df1b26206d69e847f"
+    },
+    {
+      "name": "oblique",
+      "view": "view1 1.9693981633974482 0.62 1.7 1",
+      "capture_sha256": "5e435c53aabfb69c67b233891fed948fa81ab578c20986bedde78a76bb93f0eb",
+      "rgb_sha256": "d2c894beabe7aba794fdcd2233c12565fe6f87b5fbee370da40d12d2be9d3a4d"
+    }
+  ],
+  "direct_profile_startup": "All five 1600x900 RGB hashes reproduced with world.json and settings.ini, using resize and move-pointer -1 -1.",
+  "origin": "The Birches at Alderbank, 2026-12-10, before any experimental changes"
+}

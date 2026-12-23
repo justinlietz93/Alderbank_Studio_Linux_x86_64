@@ -1,0 +1,951 @@
+{
+  "libraries": [
+    {
+      "bytes": 225672,
+      "debian_package": "libc6",
+      "file": "lib/ld-linux-x86-64.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "needed": [],
+      "sha256": "8642358c60bdf4579911381070c69cc7b1a447809b73d483ce799c4421609d21",
+      "soname": "ld-linux-x86-64.so.2"
+    },
+    {
+      "bytes": 427968,
+      "debian_package": "libflac14",
+      "file": "lib/libFLAC.so.14",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libFLAC.so.14.0.0",
+      "needed": [
+        "libogg.so.0",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "b39619be623caffbf2b04e7a2c9cc51b4ef20af8ae0434fb2693b50ebff9090f",
+      "soname": "libFLAC.so.14"
+    },
+    {
+      "bytes": 1996112,
+      "debian_package": "libsdl2-2.0-0",
+      "file": "lib/libSDL2-2.0.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.4",
+      "needed": [
+        "libasound.so.2",
+        "libm.so.6",
+        "libpulse.so.0",
+        "libsamplerate.so.0",
+        "libX11.so.6",
+        "libXext.so.6",
+        "libXcursor.so.1",
+        "libXi.so.6",
+        "libXfixes.so.3",
+        "libXrandr.so.2",
+        "libXss.so.1",
+        "libdrm.so.2",
+        "libgbm.so.1",
+        "libwayland-egl.so.1",
+        "libwayland-client.so.0",
+        "libwayland-cursor.so.0",
+        "libxkbcommon.so.0",
+        "libdecor-0.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "ee3ccdd9b5fead3ea6b55622df02b962ef7f0afd6dc193139e5b9c088f56a43f",
+      "soname": "libSDL2-2.0.so.0"
+    },
+    {
+      "bytes": 13944,
+      "debian_package": "libx11-xcb1",
+      "file": "lib/libX11-xcb.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0",
+      "needed": [],
+      "sha256": "c73c2e98ad556a412dd6eef44b857dbd3cc02f191db8af30968084565f60f311",
+      "soname": "libX11-xcb.so.1"
+    },
+    {
+      "bytes": 1342984,
+      "debian_package": "libx11-6",
+      "file": "lib/libX11.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libX11.so.6.4.0",
+      "needed": [
+        "libxcb.so.1",
+        "libc.so.6"
+      ],
+      "sha256": "b03e563b316b8b53c7988f0ee91d6656cc425538e00947a8b14482d179e80099",
+      "soname": "libX11.so.6"
+    },
+    {
+      "bytes": 14472,
+      "debian_package": "libxau6",
+      "file": "lib/libXau.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXau.so.6.0.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "4275ec5b14bec21770c44447b3a52977e211c7ba08745008f3a1783878e091bb",
+      "soname": "libXau.so.6"
+    },
+    {
+      "bytes": 47840,
+      "debian_package": "libxcursor1",
+      "file": "lib/libXcursor.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2",
+      "needed": [
+        "libXrender.so.1",
+        "libXfixes.so.3",
+        "libX11.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "0a860c0162ffa5b37d88d2075d143e4e24295416fe85bb868e2daff07d2732fd",
+      "soname": "libXcursor.so.1"
+    },
+    {
+      "bytes": 26728,
+      "debian_package": "libxdmcp6",
+      "file": "lib/libXdmcp.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "761409b24c818719f8c8a2a64a61c8ac6a3067f3d8882485dca64a98d7500040",
+      "soname": "libXdmcp.so.6"
+    },
+    {
+      "bytes": 81568,
+      "debian_package": "libxext6",
+      "file": "lib/libXext.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXext.so.6.4.0",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "74cef58f0855cbbe23fce87566249f717e5c8ebeceee09efee393616a9b17697",
+      "soname": "libXext.so.6"
+    },
+    {
+      "bytes": 26664,
+      "debian_package": "libxfixes3",
+      "file": "lib/libXfixes.so.3",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "85e29f4739a349d94d61db7a696f764d21dfe5c8db6ba7444af21416a0339187",
+      "soname": "libXfixes.so.3"
+    },
+    {
+      "bytes": 76160,
+      "debian_package": "libxi6",
+      "file": "lib/libXi.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXi.so.6.1.0",
+      "needed": [
+        "libX11.so.6",
+        "libXext.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "8ca60a4e6a90bba494e601e03e792b2d440cced9985deca64431abbd78613adb",
+      "soname": "libXi.so.6"
+    },
+    {
+      "bytes": 47384,
+      "debian_package": "libxrandr2",
+      "file": "lib/libXrandr.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0",
+      "needed": [
+        "libXext.so.6",
+        "libXrender.so.1",
+        "libX11.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "c99f3f78690b66428f91b5d66fa8531bcce8166e2324d34c911b61206b11ff52",
+      "soname": "libXrandr.so.2"
+    },
+    {
+      "bytes": 47608,
+      "debian_package": "libxrender1",
+      "file": "lib/libXrender.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0",
+      "needed": [
+        "libX11.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "39fed75f787ac251cba86e30ccd979e3df1f84dd73c63a75eeb86a18fd413e64",
+      "soname": "libXrender.so.1"
+    },
+    {
+      "bytes": 14496,
+      "debian_package": "libxss1",
+      "file": "lib/libXss.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libXss.so.1.0.0",
+      "needed": [
+        "libX11.so.6",
+        "libXext.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "ee25b3f08bed4d97c703890fb8ba27a70e0df6af67c13161e39a1e34db3396e4",
+      "soname": "libXss.so.1"
+    },
+    {
+      "bytes": 1178192,
+      "debian_package": "libasound2t64",
+      "file": "lib/libasound.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libasound.so.2.0.0",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "0faa79c7a37189b9efcd9bff5874cd1af1c05b0cc66831733087d84cbe87e811",
+      "soname": "libasound.so.2"
+    },
+    {
+      "bytes": 22368,
+      "debian_package": "libasyncns0",
+      "file": "lib/libasyncns.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "03429d16fdb490790adb62a0140573111ff8ce2f2e17937a25b93096e8570051",
+      "soname": "libasyncns.so.0"
+    },
+    {
+      "bytes": 1995216,
+      "debian_package": "libc6",
+      "file": "lib/libc.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "needed": [
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "cc7377e8816cefadbb4ee083f5387f67a4a883d90bc273160842a6ac075af662",
+      "soname": "libc.so.6"
+    },
+    {
+      "bytes": 47288,
+      "debian_package": "libcap2",
+      "file": "lib/libcap.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libcap.so.2.75",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "41217b0af128444f66dee8adda52b2ceaf19da00e5b0b155e2b87b857671286b",
+      "soname": "libcap.so.2"
+    },
+    {
+      "bytes": 350360,
+      "debian_package": "libdbus-1-3",
+      "file": "lib/libdbus-1.so.3",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libdbus-1.so.3.38.3",
+      "needed": [
+        "libsystemd.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "f8c5475204730fa615547b10b642d7e27e5954ed1c12c47507743f2b486ba5a0",
+      "soname": "libdbus-1.so.3"
+    },
+    {
+      "bytes": 43360,
+      "debian_package": "libdecor-0-0",
+      "file": "lib/libdecor-0.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libdecor-0.so.0.200.2",
+      "needed": [
+        "libwayland-client.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "4a5259c44dac64939de8d87b3983636f2619cc7fef65a25979dbd069eb42b5be",
+      "soname": "libdecor-0.so.0"
+    },
+    {
+      "bytes": 92880,
+      "debian_package": "libdrm2",
+      "file": "lib/libdrm.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libdrm.so.2.124.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "eb7a0ac1a08aa514ed9615c137d72b4b5b84dc252aa2da30b6ae712ec6378e00",
+      "soname": "libdrm.so.2"
+    },
+    {
+      "bytes": 186528,
+      "debian_package": "libexpat1",
+      "file": "lib/libexpat.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "36e7e50d21edcabed383bfddc594bb261c1c7cce456afdf23c5f53e849cda67c",
+      "soname": "libexpat.so.1"
+    },
+    {
+      "bytes": 47576,
+      "debian_package": "libffi8",
+      "file": "lib/libffi.so.8",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "922024ec5a23f7de1095b1cff2f6cbfb377b5d58cd51fd0ec2e8fe35427653e2",
+      "soname": "libffi.so.8"
+    },
+    {
+      "bytes": 18736,
+      "debian_package": "libgbm1",
+      "file": "lib/libgbm.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libgbm.so.1.0.0",
+      "needed": [
+        "libdrm.so.2",
+        "libexpat.so.1",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "ab1e16db65ef9809ee3bc2925c611dcb15e2d78a510c310f0193716c16ea6c2e",
+      "soname": "libgbm.so.1"
+    },
+    {
+      "bytes": 182856,
+      "debian_package": "libgcc-s1",
+      "file": "lib/libgcc_s.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af",
+      "soname": "libgcc_s.so.1"
+    },
+    {
+      "bytes": 76024,
+      "debian_package": "libjson-c5",
+      "file": "lib/libjson-c.so.5",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libjson-c.so.5.4.0",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "e89c0b57f2cb3b2b6aea9231fe8cec777ba4a553a790fc2cb68673c34fde5149",
+      "soname": "libjson-c.so.5"
+    },
+    {
+      "bytes": 977112,
+      "debian_package": "libc6",
+      "file": "lib/libm.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3",
+      "soname": "libm.so.6"
+    },
+    {
+      "bytes": 305128,
+      "debian_package": "libmp3lame0",
+      "file": "lib/libmp3lame.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "98d0d7579c760053242a1deac2ebe335b8f8636f44235580f05b732f5fa207bb",
+      "soname": "libmp3lame.so.0"
+    },
+    {
+      "bytes": 381112,
+      "debian_package": "libmpg123-0t64",
+      "file": "lib/libmpg123.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.3",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "b5963c5d72f19d4c86010150277a9630a13ce784b4f8af27659b66b69b25b3b8",
+      "soname": "libmpg123.so.0"
+    },
+    {
+      "bytes": 38752,
+      "debian_package": "libogg0",
+      "file": "lib/libogg.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libogg.so.0.8.5",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "642a3280273c5ecd8e1ff6c58c9fac3bffc1da41b878c9362473f59174937f77",
+      "soname": "libogg.so.0"
+    },
+    {
+      "bytes": 3549688,
+      "debian_package": "libopus0",
+      "file": "lib/libopus.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libopus.so.0.10.1",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "621e97f23655dbf2727873b7717e3b65ae8c734f84a0848f88c21edb95202357",
+      "soname": "libopus.so.0"
+    },
+    {
+      "bytes": 343088,
+      "debian_package": "libpulse0",
+      "file": "lib/libpulse.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libpulse.so.0.24.3",
+      "needed": [
+        "libpulsecommon-17.0.so",
+        "libm.so.6",
+        "libdbus-1.so.3",
+        "libc.so.6"
+      ],
+      "sha256": "2bce57f25d08141a071c348021f5f3c94bc0fdcf644b3dd22a592d6f303ce8fa",
+      "soname": "libpulse.so.0"
+    },
+    {
+      "bytes": 551112,
+      "debian_package": "libpulse0",
+      "file": "lib/libpulsecommon-17.0.so",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-17.0.so",
+      "needed": [
+        "libm.so.6",
+        "libsndfile.so.1",
+        "libdbus-1.so.3",
+        "libX11-xcb.so.1",
+        "libX11.so.6",
+        "libxcb.so.1",
+        "libsystemd.so.0",
+        "libasyncns.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "916b99b9bf3d354bdffa0aedc26480655d1ecf697e0d481ef02dc7ba5039024f",
+      "soname": "libpulsecommon-17.0.so"
+    },
+    {
+      "bytes": 1497656,
+      "debian_package": "libsamplerate0",
+      "file": "lib/libsamplerate.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libsamplerate.so.0.2.2",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "2c6ac93554ae3297ad18e81d377c39d291141e4d40a73e6f7281e49a7fcb033b",
+      "soname": "libsamplerate.so.0"
+    },
+    {
+      "bytes": 574640,
+      "debian_package": "libsndfile1",
+      "file": "lib/libsndfile.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37",
+      "needed": [
+        "libFLAC.so.14",
+        "libvorbis.so.0",
+        "libvorbisenc.so.2",
+        "libopus.so.0",
+        "libogg.so.0",
+        "libmpg123.so.0",
+        "libmp3lame.so.0",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "643e4862f5847d6e5ecb442222d93735a6d4190283df26d4b63d104141a9a056",
+      "soname": "libsndfile.so.1"
+    },
+    {
+      "bytes": 2497768,
+      "debian_package": "libstdc++6",
+      "file": "lib/libstdc++.so.6",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2",
+        "libgcc_s.so.1"
+      ],
+      "sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00",
+      "soname": "libstdc++.so.6"
+    },
+    {
+      "bytes": 1131784,
+      "debian_package": "libsystemd0",
+      "file": "lib/libsystemd.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libsystemd.so.0.40.0",
+      "needed": [
+        "libcap.so.2",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "sha256": "c59f9015342de9c2dcb2decccb3d83218849fe3e4388c723a6528254fd7606f0",
+      "soname": "libsystemd.so.0"
+    },
+    {
+      "bytes": 186280,
+      "debian_package": "libvorbis0a",
+      "file": "lib/libvorbis.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9",
+      "needed": [
+        "libm.so.6",
+        "libogg.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "0685850ab1d1e71e4c162c18b26bfa41a9dd97ff22682a773df4ba6df3bc961a",
+      "soname": "libvorbis.so.0"
+    },
+    {
+      "bytes": 694248,
+      "debian_package": "libvorbisenc2",
+      "file": "lib/libvorbisenc.so.2",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12",
+      "needed": [
+        "libvorbis.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "db5b676baf57298eedf65528ec31837f8c6fd9b7c8f03b162fc1666ce127c347",
+      "soname": "libvorbisenc.so.2"
+    },
+    {
+      "bytes": 77192,
+      "debian_package": "libwayland-client0",
+      "file": "lib/libwayland-client.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libwayland-client.so.0.23.1",
+      "needed": [
+        "libffi.so.8",
+        "libc.so.6"
+      ],
+      "sha256": "6932364e0e0c77f55b889c344abaeec0c8e0330f8cb9a017e048380937f73e10",
+      "soname": "libwayland-client.so.0"
+    },
+    {
+      "bytes": 35648,
+      "debian_package": "libwayland-cursor0",
+      "file": "lib/libwayland-cursor.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libwayland-cursor.so.0.23.1",
+      "needed": [
+        "libwayland-client.so.0",
+        "libc.so.6"
+      ],
+      "sha256": "b19fd9ab0cdb67f922261a92d3654892ed03a0ea23707889ba943ad6d4f20def",
+      "soname": "libwayland-cursor.so.0"
+    },
+    {
+      "bytes": 14192,
+      "debian_package": "libwayland-egl1",
+      "file": "lib/libwayland-egl.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libwayland-egl.so.1.23.1",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "1c8c722cbe4a412f935ec77b07506c797e3278b61e783edc6f139c940871e416",
+      "soname": "libwayland-egl.so.1"
+    },
+    {
+      "bytes": 170936,
+      "debian_package": "libxcb1",
+      "file": "lib/libxcb.so.1",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0",
+      "needed": [
+        "libXau.so.6",
+        "libXdmcp.so.6",
+        "libc.so.6"
+      ],
+      "sha256": "a1cde2cec9b7b8b38e4cca450c55c63651efb80a2458d76964b56b763043f533",
+      "soname": "libxcb.so.1"
+    },
+    {
+      "bytes": 301760,
+      "debian_package": "libxkbcommon0",
+      "file": "lib/libxkbcommon.so.0",
+      "installed_from": "/usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "sha256": "9f26c41577e0e036cbf42352e85b13db6bce953fb730555b4fc7de5362dc93bb",
+      "soname": "libxkbcommon.so.0"
+    }
+  ],
+  "library_bytes": 21959080,
+  "library_count": 44,
+  "loader": "ld-linux-x86-64.so.2",
+  "packages": {
+    "libasound2t64": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libasound2t64/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libasyncns0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libasyncns0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libc6": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-2",
+        "GPL-3",
+        "LGPL-2",
+        "LGPL-2.1",
+        "LGPL-3"
+      ],
+      "copyright": "packages/libc6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libcap2": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-2"
+      ],
+      "copyright": "packages/libcap2/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libdbus-1-3": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libdbus-1-3/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libdecor-0-0": {
+      "common_license_aliases": {
+        "GPL-3.0": "GPL-3"
+      },
+      "common_licenses": [
+        "GPL-3.0"
+      ],
+      "copyright": "packages/libdecor-0-0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libdrm2": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libdrm2/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libexpat1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libexpat1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libffi8": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL",
+        "GPL-2",
+        "LGPL-2.1",
+        "MPL-1.1"
+      ],
+      "copyright": "packages/libffi8/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libflac14": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GFDL-1.2",
+        "GPL-2",
+        "LGPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libflac14/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libgbm1": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "Apache-2.0",
+        "GPL",
+        "GPL-1",
+        "GPL-2"
+      ],
+      "copyright": "packages/libgbm1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libgcc-s1": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "Artistic",
+        "GFDL-1.2",
+        "GPL",
+        "GPL-3",
+        "LGPL"
+      ],
+      "copyright": "packages/libgcc-s1/copyright",
+      "elf_source_packages": [
+        {
+          "name": "gcc-14",
+          "version": "14.2.0-19"
+        }
+      ],
+      "version": null
+    },
+    "libjson-c5": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libjson-c5/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libmp3lame0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-1",
+        "LGPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libmp3lame0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libmpg123-0t64": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libmpg123-0t64/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libogg0": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libogg0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libopus0": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libopus0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libpulse0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-2",
+        "LGPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libpulse0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libsamplerate0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "GPL-2",
+        "GPL-3"
+      ],
+      "copyright": "packages/libsamplerate0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libsdl2-2.0-0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "Apache-2.0",
+        "GPL-3",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libsdl2-2.0-0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libsndfile1": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "Apache-2.0",
+        "GPL-2",
+        "GPL-3",
+        "LGPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libsndfile1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libstdc++6": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "Artistic",
+        "GFDL-1.2",
+        "GPL",
+        "GPL-3",
+        "LGPL"
+      ],
+      "copyright": "packages/libstdc++6/copyright",
+      "elf_source_packages": [
+        {
+          "name": "gcc-14",
+          "version": "14.2.0-19"
+        }
+      ],
+      "version": null
+    },
+    "libsystemd0": {
+      "common_license_aliases": {},
+      "common_licenses": [
+        "CC0-1.0",
+        "GPL-2",
+        "LGPL-2.1"
+      ],
+      "copyright": "packages/libsystemd0/copyright",
+      "elf_source_packages": [
+        {
+          "name": "systemd",
+          "version": "257.13-1~deb13u1"
+        }
+      ],
+      "version": null
+    },
+    "libvorbis0a": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libvorbis0a/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libvorbisenc2": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libvorbisenc2/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libwayland-client0": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libwayland-client0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libwayland-cursor0": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libwayland-cursor0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libwayland-egl1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libwayland-egl1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libx11-6": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libx11-6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libx11-xcb1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libx11-xcb1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxau6": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxau6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxcb1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxcb1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxcursor1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxcursor1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxdmcp6": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxdmcp6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxext6": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxext6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxfixes3": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxfixes3/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxi6": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxi6/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxkbcommon0": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxkbcommon0/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxrandr2": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxrandr2/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxrender1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxrender1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    },
+    "libxss1": {
+      "common_license_aliases": {},
+      "common_licenses": [],
+      "copyright": "packages/libxss1/copyright",
+      "elf_source_packages": [],
+      "version": null
+    }
+  },
+  "platform": "Linux x86-64",
+  "roots": [
+    "libSDL2-2.0.so.0",
+    "libjson-c.so.5",
+    "libstdc++.so.6",
+    "libgcc_s.so.1"
+  ]
+}

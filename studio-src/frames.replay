@@ -1,0 +1,17 @@
+resize 1600 900
+wait 4
+move-pointer -1 -1
+key h
+key 1
+capture grove.ppm
+key 3
+capture original.ppm
+key v
+capture waypost.ppm
+key c
+capture recolored.ppm
+key 1
+capture october.ppm
+key 2
+capture yard.ppm
+quit

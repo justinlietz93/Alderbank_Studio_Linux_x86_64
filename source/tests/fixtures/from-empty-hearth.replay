@@ -1,0 +1,49 @@
+# Start empty in the default 1100 x 720 window. The replay projects tile centers into
+# mouse coordinates. E sends the same input used by the desktop player.
+wheel -6
+wheel -6
+# The bole of the mature settlement birch is visibly offset from its plot center.
+point 521 335
+key e
+settle
+key e
+settle
+key e
+settle
+key e
+settle
+key e
+settle
+key e
+settle
+tile 13 16
+key e
+settle
+key e
+settle
+key e
+settle
+# Turn to the open water beside the reedbed.
+drag 400 300 500 300
+tile 14 16
+key e
+settle
+# Come back to the meadow edge before setting down the campfire.
+double-tile 12 15
+settle
+tile 12 14
+key e
+settle
+key e
+settle
+key f5
+capture fish-on-stones.ppm
+key .
+key .
+key e
+settle
+point 550 362
+key e
+settle
+capture supper.ppm
+quit

@@ -1,0 +1,9 @@
+resize 1600 900
+wait 4
+key d
+settle
+key f5
+move-pointer 12 12
+wait 3
+capture back-wall.ppm
+quit

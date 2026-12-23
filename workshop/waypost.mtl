@@ -1,0 +1,82 @@
+# Alderbank    /    The two paths    /    display RGB
+
+newmtl endgrain
+Kd 0.705882 0.584314 0.403922
+
+newmtl sapwood
+Kd 0.654902 0.513725 0.349020
+
+newmtl heartwood
+Kd 0.545098 0.407843 0.282353
+
+newmtl grain
+Kd 0.439216 0.313725 0.211765
+
+newmtl bark
+Kd 0.396078 0.290196 0.211765
+
+newmtl wetbark
+Kd 0.329412 0.258824 0.196078
+
+newmtl chalk
+Kd 0.909804 0.843137 0.635294
+
+newmtl verdigris
+Kd 0.250980 0.454902 0.443137
+
+newmtl patina
+Kd 0.192157 0.356863 0.333333
+
+newmtl seafoam
+Kd 0.462745 0.607843 0.533333
+
+newmtl madder
+Kd 0.705882 0.329412 0.231373
+
+newmtl madder_light
+Kd 0.800000 0.439216 0.313725
+
+newmtl madder_fold
+Kd 0.552941 0.254902 0.184314
+
+newmtl iron
+Kd 0.282353 0.258824 0.219608
+
+newmtl iron_edge
+Kd 0.458824 0.388235 0.290196
+
+newmtl copper
+Kd 0.682353 0.447059 0.262745
+
+newmtl brass
+Kd 0.807843 0.572549 0.313725
+
+newmtl glass
+Kd 0.972549 0.721569 0.329412
+
+newmtl honey
+Kd 0.854902 0.466667 0.211765
+
+newmtl flame
+Kd 1.000000 0.898039 0.607843
+
+newmtl shale
+Kd 0.443137 0.435294 0.364706
+
+newmtl slate
+Kd 0.392157 0.400000 0.329412
+
+newmtl pebble
+Kd 0.623529 0.596078 0.501961
+
+newmtl moss
+Kd 0.450980 0.462745 0.219608
+
+newmtl lichen
+Kd 0.580392 0.592157 0.329412
+
+newmtl reed
+Kd 0.694118 0.666667 0.396078
+
+newmtl fern
+Kd 0.325490 0.392157 0.270588

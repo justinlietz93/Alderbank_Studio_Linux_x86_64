@@ -1,0 +1,9 @@
+# Alderbank Studio · 23 December 2026
+
+Justin wants to try asset creation and gameplay feel in the demo's art style while the Earthmire engine is being developed. The December 10 World Scale build supplies the original rendering, play and scene. The studio is a separate creative experiment. The October colors, sign and alternate walking profiles are new trials. The reference remains the day-five scene from that release. The user has made no final style or engine selection.
+
+Read README.md, workshop/README.md and studio-src/README.md before changing this copy. Keep the original executable, shared assets and source checksum list intact for comparisons. Restart the studio with its usual profile to retain camera, world, preview location and trial settings. Read the latest pair in that profile's studies folder to recover the tested inputs. The named poses and the recorded images are different forms of evidence. The saved world reopens on an accepted tile, and the matched BMPs retain the exact visual pose.
+
+The original launcher and game rebuild byte-identically and five original camera views reproduce. The new client matches the original RGB values at three camera distances with the tool guide hidden. A cross-body visibility discrepancy in an early paired capture was repaired and included in the regression test. Reopen, placement, color reload and rollback, walking, matched captures and profile isolation passed on the offscreen Linux desktop driver. The physical display and input feel need the player's judgment. The preview prop is decorative.
+
+The ongoing Earthmire conversation record retains the earlier architecture comparison separately from this playable client. Current Stemma v58 had no direct Alderbank entry in the read-only lookup. Archive checks and executed frames establish the playable build's identity. No registry or source project changes were made.

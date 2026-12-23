@@ -1,0 +1,11 @@
+Earthmire · native Linux · SDL video driver offscreen
+Replay 1  resize 1600 900
+Replay 2  wait 4
+Replay 3  drag 720 425 868 500
+Replay 4  wheel -6
+Replay 5  wheel -6
+Replay 6  wheel -6
+Replay 7  move-pointer -1 -1
+Replay 8  wait 4
+Replay 9  capture scene.ppm
+Replay 10  quit 

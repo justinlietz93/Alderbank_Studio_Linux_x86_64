@@ -1,0 +1,10 @@
+resize 1600 900
+wait 4
+drag 720 425 868 500
+wheel -6
+wheel -6
+wheel -6
+move-pointer -1 -1
+wait 4
+capture scene.ppm
+quit

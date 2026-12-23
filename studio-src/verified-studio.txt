@@ -1,0 +1,4 @@
+PASS   Three original RGB views, prop, paint, restored image and both captures across the player
+PASS   Relocate, turn, switch pace, paint and reopen
+PASS   Live palette edit, rejected invalid edit, last valid files captured, successful retry
+PASS   Four accepted walking steps, three pacing presets, profile persistence and isolated storage

@@ -1,0 +1,6 @@
+resize 1600 900
+wait 4
+move-pointer -1 -1
+wait 4
+capture prev.ppm
+quit

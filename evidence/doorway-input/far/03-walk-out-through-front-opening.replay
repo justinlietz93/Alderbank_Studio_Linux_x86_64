@@ -1,0 +1,8 @@
+resize 1600 900
+wait 4
+key a
+settle
+move-pointer 12 12
+wait 3
+capture outside.ppm
+quit

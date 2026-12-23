@@ -1,0 +1,18 @@
+resize 1600 900
+wait 4
+drag 280 270 429 270
+move-pointer 405 281
+wheel -6
+wheel -6
+wheel -6
+wheel -6
+wheel -6
+wheel -6
+wheel -6
+wheel -6
+wait 4
+key f5
+move-pointer 12 12
+wait 3
+capture waking.ppm
+quit

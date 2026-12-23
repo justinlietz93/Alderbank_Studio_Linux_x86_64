@@ -1,0 +1,1588 @@
+{
+  "driver": "dummy",
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "native_window": [
+    1600,
+    900
+  ],
+  "work": {
+    "wide": {
+      "yaw_degrees": 45.0,
+      "tilt": 0.5,
+      "zoom": 1.7,
+      "meal": {
+        "berries_left": 1,
+        "energy_before": 98,
+        "energy_after": 100
+      },
+      "materials": {
+        "branch": [
+          10
+        ],
+        "stone": [
+          11
+        ],
+        "axe": [
+          11
+        ],
+        "logs": [
+          10,
+          10
+        ]
+      },
+      "ticks": [
+        0,
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        15,
+        15
+      ],
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 405 281",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "plain-ground-beside-birch",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 728 450",
+            "mouse-down 3 728 450",
+            "mouse-up 3 728 450",
+            "settle",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "pick-berries-across-resize",
+          "tick": 2,
+          "revision": 2,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "resize 1100 720",
+            "wait 4",
+            "point 608 411",
+            "key e",
+            "settle",
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 872 514",
+            "mouse-down 3 872 514",
+            "mouse-up 3 872 514",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture pick-after-resize.ppm"
+          ]
+        },
+        {
+          "stage": "eat-carried-berry",
+          "tick": 3,
+          "revision": 3,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 800 452",
+            "key e",
+            "settle"
+          ]
+        },
+        {
+          "stage": "step-into-clearing",
+          "tick": 4,
+          "revision": 4,
+          "position": [
+            9,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 728 522",
+            "settle"
+          ]
+        },
+        {
+          "stage": "approach-and-gather",
+          "tick": 7,
+          "revision": 7,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 836 382",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture gathered.ppm"
+          ]
+        },
+        {
+          "stage": "leave-tree-without-working",
+          "tick": 8,
+          "revision": 8,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 872 522",
+            "settle"
+          ]
+        },
+        {
+          "stage": "chip-outcrop",
+          "tick": 9,
+          "revision": 9,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 872 439",
+            "key e",
+            "settle"
+          ]
+        },
+        {
+          "stage": "knap-axe",
+          "tick": 11,
+          "revision": 10,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 872 439",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture knapped.ppm"
+          ]
+        },
+        {
+          "stage": "fell-birch",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 764 418",
+            "key tab",
+            "key e",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture felled.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-stump",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "6cfc9e3603361f51260206ac2fd9b07f9b32de8ca77e631044f81dd2e6ea0408",
+          "png_sha256": "68177649a0d880683dcf7a8e0efcae83b027d908c49d1d14f1f3c7f897db2bb0"
+        },
+        {
+          "file": "pick-after-resize.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "b676b44127fbe155d2b4cc211004e537367be5fc2e8cda019efcc79d6173dd30",
+          "png_sha256": "5062baf0edeaa0af0aae2b0495877598cd364f53469a8827dd7c17eae7a713fd"
+        },
+        {
+          "file": "gathered.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "d7864439dccb4393cce68d7df7c0291ceefe25d5bf352cc96c36afcd5e449567",
+          "png_sha256": "a8c0afcc966b3ce5713dfa1cf86dcac365ac3cf0e57e331d5f21db381e7e8907"
+        },
+        {
+          "file": "knapped.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "75a8133a469e0e3842560ab005bfc0374511d47d750e75e02aaf238e0439e79c",
+          "png_sha256": "903947eebf4bbc0e18fa76532539941af968de043e8f805d645c03147edcf60f"
+        },
+        {
+          "file": "felled.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "365c659f618f8af72e92a952f0a90d19421dc7073e7d16e3d5e9e058c764c85c",
+          "png_sha256": "5a0e9736f00c9cc1275a9882f1225ae9d27164507a21eb0dd79fec403aea107a"
+        }
+      ],
+      "final_world_sha256": "78291a1f5ae0f4221a9ab6eaa7aa1b929e0f66a88374e1a64c8d9576df032d06"
+    },
+    "close": {
+      "yaw_degrees": 45.0,
+      "tilt": 0.5,
+      "zoom": 11.5,
+      "meal": {
+        "berries_left": 1,
+        "energy_before": 98,
+        "energy_after": 100
+      },
+      "materials": {
+        "branch": [
+          10
+        ],
+        "stone": [
+          11
+        ],
+        "axe": [
+          11
+        ],
+        "logs": [
+          10,
+          10
+        ]
+      },
+      "ticks": [
+        0,
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        15,
+        15
+      ],
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 405 281",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "plain-ground-beside-birch",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 311 593",
+            "mouse-down 3 311 593",
+            "mouse-up 3 311 593",
+            "settle",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "pick-berries-across-resize",
+          "tick": 2,
+          "revision": 2,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "resize 1100 720",
+            "wait 4",
+            "point 941 632",
+            "key e",
+            "settle",
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 1289 790",
+            "mouse-down 3 1289 790",
+            "mouse-up 3 1289 790",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture pick-after-resize.ppm"
+          ]
+        },
+        {
+          "stage": "eat-carried-berry",
+          "tick": 3,
+          "revision": 3,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 800 490",
+            "key e",
+            "settle"
+          ]
+        },
+        {
+          "stage": "step-into-clearing",
+          "tick": 4,
+          "revision": 4,
+          "position": [
+            9,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 311 847",
+            "settle"
+          ]
+        },
+        {
+          "stage": "approach-and-gather",
+          "tick": 7,
+          "revision": 7,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 1046 251",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture gathered.ppm"
+          ]
+        },
+        {
+          "stage": "leave-tree-without-working",
+          "tick": 8,
+          "revision": 8,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "double-point 1289 847",
+            "settle"
+          ]
+        },
+        {
+          "stage": "chip-outcrop",
+          "tick": 9,
+          "revision": 9,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 1289 521",
+            "key e",
+            "settle"
+          ]
+        },
+        {
+          "stage": "knap-axe",
+          "tick": 11,
+          "revision": 10,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 1289 521",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture knapped.ppm"
+          ]
+        },
+        {
+          "stage": "fell-birch",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "point 557 378",
+            "key tab",
+            "key e",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture felled.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-stump",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "6a8dbd1a6d49c28a590906a5b5aaab652fd2b77a9511680414abd6311bea9aa5",
+          "png_sha256": "f36addb81989856c9e167243898f1da1464bcc8a8cead19ae30ab6d8b0bf6c0e"
+        },
+        {
+          "file": "pick-after-resize.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "bd3d47f8849bdbc7949256c59071ad33dd1606295c463f495753e697232da86e",
+          "png_sha256": "b8e30275304b82dbc45a1f4d2d6996e78bd7c35376b8dffdd6a6e22ca363f6c4"
+        },
+        {
+          "file": "gathered.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "2f8bd66a7f20b441413d8b85001813c1e4aca7cb65d83a251a74c1550ca44a1b",
+          "png_sha256": "126a1d059e8d8dcd394190ac3f57a0b54af6b68f8c7c6bad4fde7104c64b3f16"
+        },
+        {
+          "file": "knapped.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "f6cb918f74d030b0aa998ed301e831c0885e5dfa58371b5eb4eaa22aadfba499",
+          "png_sha256": "30cfb97de097ef797696aa7d3dcf0df07b02cfa241bfc33d31ef63941c4f674c"
+        },
+        {
+          "file": "felled.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "ddfb97c0570b33c3e636c84ef0b3cf8f71a967fd08b081c3a7689409f4934451",
+          "png_sha256": "66be00dcf074fbf9e62664b04547a0b45843f817325614b350eb844192e884b9"
+        }
+      ],
+      "final_world_sha256": "78291a1f5ae0f4221a9ab6eaa7aa1b929e0f66a88374e1a64c8d9576df032d06"
+    }
+  },
+  "uninterrupted": {
+    "wide": {
+      "stages": [
+        {
+          "stage": "uninterrupted-work",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 405 281",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 0",
+            "move-pointer 728 450",
+            "mouse-down 3 728 450",
+            "mouse-up 3 728 450",
+            "settle",
+            "key f5",
+            "until-turn 0",
+            "resize 1100 720",
+            "wait 4",
+            "point 608 411",
+            "key e",
+            "settle",
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 872 514",
+            "mouse-down 3 872 514",
+            "mouse-up 3 872 514",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 2",
+            "point 800 452",
+            "key e",
+            "settle",
+            "until-turn 3",
+            "double-point 728 522",
+            "settle",
+            "until-turn 4",
+            "point 836 382",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 7",
+            "double-point 872 522",
+            "settle",
+            "until-turn 8",
+            "point 872 439",
+            "key e",
+            "settle",
+            "until-turn 9",
+            "point 872 439",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 11",
+            "point 764 418",
+            "key tab",
+            "key e",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 15",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture whole-trip.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-whole-trip",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "whole-trip.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "365c659f618f8af72e92a952f0a90d19421dc7073e7d16e3d5e9e058c764c85c",
+          "png_sha256": "5a0e9736f00c9cc1275a9882f1225ae9d27164507a21eb0dd79fec403aea107a"
+        }
+      ],
+      "final_world_sha256": "78291a1f5ae0f4221a9ab6eaa7aa1b929e0f66a88374e1a64c8d9576df032d06"
+    },
+    "close": {
+      "stages": [
+        {
+          "stage": "uninterrupted-work",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 405 281",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 0",
+            "move-pointer 311 593",
+            "mouse-down 3 311 593",
+            "mouse-up 3 311 593",
+            "settle",
+            "key f5",
+            "until-turn 0",
+            "resize 1100 720",
+            "wait 4",
+            "point 941 632",
+            "key e",
+            "settle",
+            "resize 1600 900",
+            "wait 4",
+            "move-pointer 1289 790",
+            "mouse-down 3 1289 790",
+            "mouse-up 3 1289 790",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 2",
+            "point 800 490",
+            "key e",
+            "settle",
+            "until-turn 3",
+            "double-point 311 847",
+            "settle",
+            "until-turn 4",
+            "point 1046 251",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 7",
+            "double-point 1289 847",
+            "settle",
+            "until-turn 8",
+            "point 1289 521",
+            "key e",
+            "settle",
+            "until-turn 9",
+            "point 1289 521",
+            "key e",
+            "settle",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 11",
+            "point 557 378",
+            "key tab",
+            "key e",
+            "settle",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "until-turn 15",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture whole-trip.ppm"
+          ]
+        },
+        {
+          "stage": "reopen-whole-trip",
+          "tick": 15,
+          "revision": 12,
+          "position": [
+            8,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "whole-trip.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "ddfb97c0570b33c3e636c84ef0b3cf8f71a967fd08b081c3a7689409f4934451",
+          "png_sha256": "66be00dcf074fbf9e62664b04547a0b45843f817325614b350eb844192e884b9"
+        }
+      ],
+      "final_world_sha256": "78291a1f5ae0f4221a9ab6eaa7aa1b929e0f66a88374e1a64c8d9576df032d06"
+    }
+  },
+  "orbit": {
+    "angles_and_tilts": [
+      [
+        -156.8636485438928,
+        0.32
+      ],
+      [
+        -67.02386626737972,
+        0.72
+      ],
+      [
+        22.81591600913337,
+        0.48
+      ],
+      [
+        112.65569828564645,
+        0.5008
+      ]
+    ],
+    "cumulative_drag_degrees": 359.35912910605236,
+    "interrupted_route": {
+      "from": [
+        9,
+        13
+      ],
+      "to": [
+        9,
+        17
+      ],
+      "stopped_at": [
+        9,
+        14
+      ]
+    },
+    "work_position": [
+      9,
+      13
+    ],
+    "stages": [
+      {
+        "stage": "frame-and-checkpoint",
+        "tick": 0,
+        "revision": 0,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "drag 280 270 429 270",
+          "move-pointer 405 281",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wheel -6",
+          "wait 4",
+          "key f5",
+          "move-pointer 12 12",
+          "wait 3",
+          "capture waking.ppm"
+        ]
+      },
+      {
+        "stage": "turn-1",
+        "tick": 0,
+        "revision": 0,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "drag 280 270 476 110",
+          "wait 2",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "turn-2",
+        "tick": 0,
+        "revision": 0,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "drag 280 270 476 520",
+          "wait 2",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "turn-3",
+        "tick": 0,
+        "revision": 0,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "drag 280 270 476 120",
+          "wait 2",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "turn-4",
+        "tick": 0,
+        "revision": 0,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "drag 280 270 476 283",
+          "wait 2",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "interrupt-ground-route",
+        "tick": 1,
+        "revision": 1,
+        "position": [
+          9,
+          14
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "double-point 423 407",
+          "until-turn 1",
+          "focus lost",
+          "focus gained",
+          "wait 130",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "work-after-focus",
+        "tick": 3,
+        "revision": 3,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "point 855 544",
+          "key e",
+          "settle",
+          "key f5",
+          "move-pointer 12 12",
+          "wait 3",
+          "capture reedbank-orbit.ppm"
+        ]
+      },
+      {
+        "stage": "reopen-orbit",
+        "tick": 3,
+        "revision": 3,
+        "position": [
+          9,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "wait 40"
+        ]
+      }
+    ],
+    "captures": [
+      {
+        "file": "waking.png",
+        "size": [
+          1600,
+          900
+        ],
+        "rgb_sha256": "8e209413fb5fe9d86e54c49982eb9e63b846bc290b9ee129882d8acf57df25af",
+        "png_sha256": "d1964d3cfb6fd1aca0b054a104bb00482031b21915295ca8930d7ceee8284239"
+      },
+      {
+        "file": "reedbank-orbit.png",
+        "size": [
+          1600,
+          900
+        ],
+        "rgb_sha256": "42dacc278b44fb0fb8d6868c93509f1091669601c5f599db289980f5b175395e",
+        "png_sha256": "a3125c64c7e94e5e1fa6a52823851aeffcc861811597b5d58a11294ef23b6ece"
+      }
+    ],
+    "final_world_sha256": "69554d89d96227976f90939279acaf03dd06061938b4e131504526d843f83f4a"
+  },
+  "movement": [
+    {
+      "keys": "w",
+      "start": [
+        9,
+        13
+      ],
+      "end": [
+        6,
+        15
+      ],
+      "steps": 5,
+      "world_delta": [
+        -3,
+        2
+      ],
+      "projected_delta": [
+        -0.6504686109199556,
+        -1.7731956030150666
+      ],
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 1.7,
+      "tick_after_focus": 6,
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-with-w",
+          "tick": 5,
+          "revision": 5,
+          "position": [
+            6,
+            15
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down w",
+            "until-turn 5",
+            "keys-up w",
+            "settle"
+          ]
+        },
+        {
+          "stage": "interrupted-hold",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            6,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down d",
+            "until-turn 6",
+            "focus lost",
+            "focus gained",
+            "repeat d",
+            "key-up d",
+            "wait 120",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "idle-after-focus",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            6,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "8e209413fb5fe9d86e54c49982eb9e63b846bc290b9ee129882d8acf57df25af",
+          "png_sha256": "d1964d3cfb6fd1aca0b054a104bb00482031b21915295ca8930d7ceee8284239"
+        }
+      ],
+      "final_world_sha256": "0958d436a46ba739cd04cace0afc3ab800263f5b6469eaa81e91229be538e1ee"
+    },
+    {
+      "keys": "wd",
+      "start": [
+        9,
+        13
+      ],
+      "end": [
+        5,
+        12
+      ],
+      "steps": 5,
+      "world_delta": [
+        -4,
+        -1
+      ],
+      "projected_delta": [
+        2.500432089010147,
+        -1.6391948761700323
+      ],
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 1.7,
+      "tick_after_focus": 6,
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wheel -6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-with-wd",
+          "tick": 5,
+          "revision": 5,
+          "position": [
+            5,
+            12
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down wd",
+            "until-turn 5",
+            "keys-up wd",
+            "settle"
+          ]
+        },
+        {
+          "stage": "interrupted-hold",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            5,
+            11
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down d",
+            "until-turn 6",
+            "focus lost",
+            "focus gained",
+            "repeat d",
+            "key-up d",
+            "wait 120",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "idle-after-focus",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            5,
+            11
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "8e209413fb5fe9d86e54c49982eb9e63b846bc290b9ee129882d8acf57df25af",
+          "png_sha256": "d1964d3cfb6fd1aca0b054a104bb00482031b21915295ca8930d7ceee8284239"
+        }
+      ],
+      "final_world_sha256": "90a5934ddaccbb1234c5a2bfe1ae6277ad6fb100874f78425d91d720852f491e"
+    },
+    {
+      "keys": "w",
+      "start": [
+        9,
+        13
+      ],
+      "end": [
+        6,
+        15
+      ],
+      "steps": 5,
+      "world_delta": [
+        -3,
+        2
+      ],
+      "projected_delta": [
+        -0.6504686109199556,
+        -0.9220617135678347
+      ],
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 11.5,
+      "tick_after_focus": 6,
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-with-w",
+          "tick": 5,
+          "revision": 5,
+          "position": [
+            6,
+            15
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down w",
+            "until-turn 5",
+            "keys-up w",
+            "settle"
+          ]
+        },
+        {
+          "stage": "interrupted-hold",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            6,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down d",
+            "until-turn 6",
+            "focus lost",
+            "focus gained",
+            "repeat d",
+            "key-up d",
+            "wait 120",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "idle-after-focus",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            6,
+            14
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "038f9c79c3f427af1589b4013c53977ca3ca7653fe5153f38f1dded0e26993a9",
+          "png_sha256": "d3ca21e76330709612f37a160549d834b2e2c82d99b1bec85c90752db1f02d43"
+        }
+      ],
+      "final_world_sha256": "0958d436a46ba739cd04cace0afc3ab800263f5b6469eaa81e91229be538e1ee"
+    },
+    {
+      "keys": "wd",
+      "start": [
+        9,
+        13
+      ],
+      "end": [
+        5,
+        12
+      ],
+      "steps": 5,
+      "world_delta": [
+        -4,
+        -1
+      ],
+      "projected_delta": [
+        2.500432089010147,
+        -0.8523813356084169
+      ],
+      "yaw_degrees": 113.29656917959413,
+      "zoom": 11.5,
+      "tick_after_focus": 6,
+      "stages": [
+        {
+          "stage": "frame-and-checkpoint",
+          "tick": 0,
+          "revision": 0,
+          "position": [
+            9,
+            13
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "drag 280 270 429 270",
+            "move-pointer 405 281",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wheel 6",
+            "wait 4",
+            "key f5",
+            "move-pointer 12 12",
+            "wait 3",
+            "capture waking.ppm"
+          ]
+        },
+        {
+          "stage": "walk-with-wd",
+          "tick": 5,
+          "revision": 5,
+          "position": [
+            5,
+            12
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down wd",
+            "until-turn 5",
+            "keys-up wd",
+            "settle"
+          ]
+        },
+        {
+          "stage": "interrupted-hold",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            5,
+            11
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "keys-down d",
+            "until-turn 6",
+            "focus lost",
+            "focus gained",
+            "repeat d",
+            "key-up d",
+            "wait 120",
+            "key f5"
+          ]
+        },
+        {
+          "stage": "idle-after-focus",
+          "tick": 6,
+          "revision": 6,
+          "position": [
+            5,
+            11
+          ],
+          "inputs": [
+            "resize 1600 900",
+            "wait 4",
+            "wait 40"
+          ]
+        }
+      ],
+      "captures": [
+        {
+          "file": "waking.png",
+          "size": [
+            1600,
+            900
+          ],
+          "rgb_sha256": "038f9c79c3f427af1589b4013c53977ca3ca7653fe5153f38f1dded0e26993a9",
+          "png_sha256": "d3ca21e76330709612f37a160549d834b2e2c82d99b1bec85c90752db1f02d43"
+        }
+      ],
+      "final_world_sha256": "90a5934ddaccbb1234c5a2bfe1ae6277ad6fb100874f78425d91d720852f491e"
+    }
+  ],
+  "legacy": {
+    "source_sha256": "0640511398e38e5763ff28fd491b312f13a2e29d720442db5e38b432601dca27",
+    "old_tick": 51,
+    "old_position": [
+      8,
+      13
+    ],
+    "stages": [
+      {
+        "stage": "old-world-reopened",
+        "tick": 51,
+        "revision": 37,
+        "position": [
+          8,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "wait 35",
+          "move-pointer 12 12",
+          "wait 3",
+          "capture old-roof.ppm"
+        ]
+      },
+      {
+        "stage": "checkpoint-old-world",
+        "tick": 51,
+        "revision": 37,
+        "position": [
+          8,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "key f5"
+        ]
+      },
+      {
+        "stage": "rest-restore",
+        "tick": 51,
+        "revision": 37,
+        "position": [
+          8,
+          13
+        ],
+        "inputs": [
+          "resize 1600 900",
+          "wait 4",
+          "key x",
+          "settle",
+          "key f9",
+          "settle"
+        ]
+      }
+    ],
+    "captures": [
+      {
+        "file": "old-roof.png",
+        "size": [
+          1600,
+          900
+        ],
+        "rgb_sha256": "ca2db106564f2074d7400b1bed9741d0b8aaa41eab0798f4afd3ce693927559a",
+        "png_sha256": "eb7b1614484c1e120e243ac7994da7f5130c3689f9f3311aae6cedf8ac363d38"
+      }
+    ],
+    "final_world_sha256": "0640511398e38e5763ff28fd491b312f13a2e29d720442db5e38b432601dca27"
+  },
+  "matched_worlds": true,
+  "protected_directories_empty_after_play": [
+    "HOME",
+    "XDG_DATA_HOME",
+    "XDG_CONFIG_HOME",
+    "XDG_STATE_HOME",
+    "XDG_CACHE_HOME",
+    "XDG_RUNTIME_DIR"
+  ],
+  "native_launches": 53
+}

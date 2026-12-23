@@ -1,0 +1,335 @@
+{
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "driver": "offscreen",
+  "source_save": "evidence/fish-on-stones.json",
+  "source_save_sha256": "b6117eb6dd51f8048547997d24aedb01f3a12cafe0c082147b8d05adf6d40e6e",
+  "source_turn": 137,
+  "capture_world_sha256": "85621ad05fb6cbbb28d150f24eba26544132ce1085a8b772956d6e4ddea976d6",
+  "capture_world_turn": 142,
+  "capture_world_revision": 122,
+  "subjects": {
+    "settler": [
+      7,
+      15
+    ],
+    "birch": [
+      6,
+      16
+    ],
+    "cabin": [
+      8,
+      13
+    ]
+  },
+  "camera_only_reopens_unchanged": true,
+  "protected_directories_empty": true,
+  "method": "SDL software renderer readback compared in uncompressed RGB against a separate deterministic scene render. Bounds count visible pixels with both matching RGB and object ownership, and are inclusive. HUD overlays can obscure scene pixels.",
+  "frames": [
+    {
+      "name": "far",
+      "png": "far/far.png",
+      "png_sha256": "8ce5a741d427063aa38b58296dd1d1a8a00521faf0319f8a1cc4597c257b1aeb",
+      "rgb_sha256": "90bf7f2e8f24f631b3663f4c5f32aff35b837c5c1908135785cc10e11a641575",
+      "replay_sha256": "10060001b83e0d18d31a02028b8ab9c0b1d89572430e4ede18997e3aa1bd562c",
+      "yaw_degrees": -50.79854334587364,
+      "tilt_control": 0.62,
+      "zoom": 1.7,
+      "dimensions_m": {
+        "settler_height": 1.75,
+        "birch_height": 11.4139,
+        "birch_trunk_diameter": 0.420696,
+        "birch_crown_envelope_diameter": 4.34581,
+        "cabin_floor_width": 3.72,
+        "cabin_floor_depth": 3.9,
+        "cabin_door_width": 1,
+        "cabin_door_height": 2.05,
+        "cabin_wall_height": 2.5,
+        "cabin_ridge_height": 3.85
+      },
+      "window": [
+        1600,
+        900
+      ],
+      "scene_raster": [
+        1120,
+        630
+      ],
+      "whole_window_rgb_matches": 1428713,
+      "settler": {
+        "painted_pixels": 1195,
+        "matching_window_pixels": 1195,
+        "bounds_xyxy": [
+          784,
+          426,
+          823,
+          485
+        ]
+      },
+      "birch": {
+        "painted_pixels": 12418,
+        "matching_window_pixels": 12418,
+        "bounds_xyxy": [
+          793,
+          184,
+          905,
+          578
+        ]
+      },
+      "cabin": {
+        "painted_pixels": 28492,
+        "matching_window_pixels": 28492,
+        "bounds_xyxy": [
+          613,
+          206,
+          802,
+          420
+        ]
+      }
+    },
+    {
+      "name": "near",
+      "png": "near/near.png",
+      "png_sha256": "8a00e0584058c83c99b7516b39b20ac5891e9048fe3dcf9c51cc1120c4fcbe96",
+      "rgb_sha256": "3ba8d0b028766fe3aaf6ec54edaec71cc91e3de3549c87c45cb00beac6cc555e",
+      "replay_sha256": "a4e2f4a645d44be60d4e91d99673c8829d15b23d39316f6ac6ec5ef0711e4e91",
+      "yaw_degrees": -50.79854334587364,
+      "tilt_control": 0.62,
+      "zoom": 11.5,
+      "dimensions_m": {
+        "settler_height": 1.75,
+        "birch_height": 11.4139,
+        "birch_trunk_diameter": 0.420696,
+        "birch_crown_envelope_diameter": 4.34581,
+        "cabin_floor_width": 3.72,
+        "cabin_floor_depth": 3.9,
+        "cabin_door_width": 1,
+        "cabin_door_height": 2.05,
+        "cabin_wall_height": 2.5,
+        "cabin_ridge_height": 3.85
+      },
+      "window": [
+        1600,
+        900
+      ],
+      "scene_raster": [
+        1120,
+        630
+      ],
+      "whole_window_rgb_matches": 1428713,
+      "settler": {
+        "painted_pixels": 54051,
+        "matching_window_pixels": 54051,
+        "bounds_xyxy": [
+          693,
+          313,
+          968,
+          712
+        ]
+      },
+      "birch": {
+        "painted_pixels": 89615,
+        "matching_window_pixels": 89615,
+        "bounds_xyxy": [
+          944,
+          0,
+          1252,
+          899
+        ]
+      },
+      "cabin": {
+        "painted_pixels": 285140,
+        "matching_window_pixels": 282065,
+        "bounds_xyxy": [
+          0,
+          0,
+          809,
+          452
+        ]
+      }
+    },
+    {
+      "name": "yard",
+      "png": "yard/yard.png",
+      "png_sha256": "b1d2051dafe92a2a47e1171502d97e155830d59a63e5384387f7e50bfb8c4b3b",
+      "rgb_sha256": "c1959fd667ce148ad91e42abbc967ca0b1696a96f29fd1510233780211cbac38",
+      "replay_sha256": "c3e719bba395adbac17f811d5564132b600ddd9cab32dc3c198b1b25bbb3c20f",
+      "yaw_degrees": -50.79854334587364,
+      "tilt_control": 0.62,
+      "zoom": 2.365,
+      "dimensions_m": {
+        "settler_height": 1.75,
+        "birch_height": 11.4139,
+        "birch_trunk_diameter": 0.420696,
+        "birch_crown_envelope_diameter": 4.34581,
+        "cabin_floor_width": 3.72,
+        "cabin_floor_depth": 3.9,
+        "cabin_door_width": 1,
+        "cabin_door_height": 2.05,
+        "cabin_wall_height": 2.5,
+        "cabin_ridge_height": 3.85
+      },
+      "window": [
+        1600,
+        900
+      ],
+      "scene_raster": [
+        1120,
+        630
+      ],
+      "whole_window_rgb_matches": 1428713,
+      "settler": {
+        "painted_pixels": 2245,
+        "matching_window_pixels": 2245,
+        "bounds_xyxy": [
+          779,
+          406,
+          833,
+          486
+        ]
+      },
+      "birch": {
+        "painted_pixels": 24073,
+        "matching_window_pixels": 24073,
+        "bounds_xyxy": [
+          791,
+          70,
+          946,
+          616
+        ]
+      },
+      "cabin": {
+        "painted_pixels": 55056,
+        "matching_window_pixels": 55056,
+        "bounds_xyxy": [
+          540,
+          100,
+          802,
+          399
+        ]
+      }
+    },
+    {
+      "name": "reverse",
+      "png": "reverse/reverse.png",
+      "png_sha256": "880b54a9de000a53b754f9027ff1c7a73fac99e94ee9e60b51bd4b91a6c3d982",
+      "rgb_sha256": "137603ce64aee4f21ba473a76a67cde1fa61bc403152b94df1b26206d69e847f",
+      "replay_sha256": "f7736fda1267930de37392de2adc0d8bff0d20afdef224cffdab9b6b600c0e75",
+      "yaw_degrees": 128.88102120715251,
+      "tilt_control": 0.62,
+      "zoom": 1.7,
+      "dimensions_m": {
+        "settler_height": 1.75,
+        "birch_height": 11.4139,
+        "birch_trunk_diameter": 0.420696,
+        "birch_crown_envelope_diameter": 4.34581,
+        "cabin_floor_width": 3.72,
+        "cabin_floor_depth": 3.9,
+        "cabin_door_width": 1,
+        "cabin_door_height": 2.05,
+        "cabin_wall_height": 2.5,
+        "cabin_ridge_height": 3.85
+      },
+      "window": [
+        1600,
+        900
+      ],
+      "scene_raster": [
+        1120,
+        630
+      ],
+      "whole_window_rgb_matches": 1428713,
+      "settler": {
+        "painted_pixels": 1200,
+        "matching_window_pixels": 1200,
+        "bounds_xyxy": [
+          784,
+          426,
+          823,
+          483
+        ]
+      },
+      "birch": {
+        "painted_pixels": 21227,
+        "matching_window_pixels": 21227,
+        "bounds_xyxy": [
+          691,
+          10,
+          813,
+          405
+        ]
+      },
+      "cabin": {
+        "painted_pixels": 28936,
+        "matching_window_pixels": 28936,
+        "bounds_xyxy": [
+          794,
+          447,
+          988,
+          662
+        ]
+      }
+    },
+    {
+      "name": "oblique",
+      "png": "oblique/oblique.png",
+      "png_sha256": "5e435c53aabfb69c67b233891fed948fa81ab578c20986bedde78a76bb93f0eb",
+      "rgb_sha256": "d2c894beabe7aba794fdcd2233c12565fe6f87b5fbee370da40d12d2be9d3a4d",
+      "replay_sha256": "82c23b38e274481458f6faa27bd4a8a7b2e9ead5da48a0557666d50b38cd68d5",
+      "yaw_degrees": 112.83820294348946,
+      "tilt_control": 0.62,
+      "zoom": 1.7,
+      "dimensions_m": {
+        "settler_height": 1.75,
+        "birch_height": 11.4139,
+        "birch_trunk_diameter": 0.420696,
+        "birch_crown_envelope_diameter": 4.34581,
+        "cabin_floor_width": 3.72,
+        "cabin_floor_depth": 3.9,
+        "cabin_door_width": 1,
+        "cabin_door_height": 2.05,
+        "cabin_wall_height": 2.5,
+        "cabin_ridge_height": 3.85
+      },
+      "window": [
+        1600,
+        900
+      ],
+      "scene_raster": [
+        1120,
+        630
+      ],
+      "whole_window_rgb_matches": 1428713,
+      "settler": {
+        "painted_pixels": 1203,
+        "matching_window_pixels": 1203,
+        "bounds_xyxy": [
+          784,
+          426,
+          823,
+          485
+        ]
+      },
+      "birch": {
+        "painted_pixels": 21937,
+        "matching_window_pixels": 21937,
+        "bounds_xyxy": [
+          649,
+          23,
+          776,
+          418
+        ]
+      },
+      "cabin": {
+        "painted_pixels": 27270,
+        "matching_window_pixels": 27270,
+        "bounds_xyxy": [
+          850,
+          437,
+          1032,
+          638
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "current_native_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "previous_native_sha256": "11dbfd37c5df7378027703c1e36a898b5191d6aada562bdade01f43e98ceef29",
+  "comparison_world": "85621ad05fb6cbbb28d150f24eba26544132ce1085a8b772956d6e4ddea976d6",
+  "captures": [
+    {
+      "name": "far",
+      "width": 1600,
+      "height": 900,
+      "settings": "view1 -0.88660183660255165 0.62 1.7 1",
+      "previous_png_sha256": "c028a8cc92b1074c209908ba14804d499fe8cdf7453c39e10ff37d0ab7522e39",
+      "current_png_sha256": "8ce5a741d427063aa38b58296dd1d1a8a00521faf0319f8a1cc4597c257b1aeb",
+      "previous_native_readback": {
+        "window": [
+          1600,
+          900
+        ],
+        "scene_raster": [
+          1120,
+          630
+        ],
+        "whole_window_rgb_matches": 1428713,
+        "settler": {
+          "painted_pixels": 680,
+          "matching_window_pixels": 680,
+          "bounds_xyxy": [
+            784,
+            426,
+            823,
+            485
+          ]
+        },
+        "birch": {
+          "painted_pixels": 2414,
+          "matching_window_pixels": 2414,
+          "bounds_xyxy": [
+            756,
+            413,
+            836,
+            582
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 15748,
+          "matching_window_pixels": 15748,
+          "bounds_xyxy": [
+            629,
+            236,
+            783,
+            395
+          ]
+        }
+      },
+      "current_native_readback": {
+        "settler": {
+          "painted_pixels": 1195,
+          "matching_window_pixels": 1195,
+          "bounds_xyxy": [
+            784,
+            426,
+            823,
+            485
+          ]
+        },
+        "birch": {
+          "painted_pixels": 12418,
+          "matching_window_pixels": 12418,
+          "bounds_xyxy": [
+            793,
+            184,
+            905,
+            578
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 28492,
+          "matching_window_pixels": 28492,
+          "bounds_xyxy": [
+            613,
+            206,
+            802,
+            420
+          ]
+        }
+      }
+    },
+    {
+      "name": "near",
+      "width": 1600,
+      "height": 900,
+      "settings": "view1 -0.88660183660255165 0.62 11.5 1",
+      "previous_png_sha256": "e2f6abcbc591e288f5be49d219cc028e297ffa5176ef4fe4c78df470e4fa7113",
+      "current_png_sha256": "8a00e0584058c83c99b7516b39b20ac5891e9048fe3dcf9c51cc1120c4fcbe96",
+      "previous_native_readback": {
+        "window": [
+          1600,
+          900
+        ],
+        "scene_raster": [
+          1120,
+          630
+        ],
+        "whole_window_rgb_matches": 1428713,
+        "settler": {
+          "painted_pixels": 23268,
+          "matching_window_pixels": 23268,
+          "bounds_xyxy": [
+            693,
+            313,
+            968,
+            712
+          ]
+        },
+        "birch": {
+          "painted_pixels": 76992,
+          "matching_window_pixels": 76992,
+          "bounds_xyxy": [
+            503,
+            0,
+            1038,
+            899
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 150364,
+          "matching_window_pixels": 147289,
+          "bounds_xyxy": [
+            0,
+            0,
+            613,
+            348
+          ]
+        }
+      },
+      "current_native_readback": {
+        "settler": {
+          "painted_pixels": 54051,
+          "matching_window_pixels": 54051,
+          "bounds_xyxy": [
+            693,
+            313,
+            968,
+            712
+          ]
+        },
+        "birch": {
+          "painted_pixels": 89615,
+          "matching_window_pixels": 89615,
+          "bounds_xyxy": [
+            944,
+            0,
+            1252,
+            899
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 285140,
+          "matching_window_pixels": 282065,
+          "bounds_xyxy": [
+            0,
+            0,
+            809,
+            452
+          ]
+        }
+      }
+    },
+    {
+      "name": "yard",
+      "width": 1600,
+      "height": 900,
+      "settings": "view1 -0.88660183660255165 0.62 2.3650000000000002 1",
+      "previous_png_sha256": "551859fb27464e0cc49f786e252445433d330a9f4a0d964101e0693b109b2a10",
+      "current_png_sha256": "b1d2051dafe92a2a47e1171502d97e155830d59a63e5384387f7e50bfb8c4b3b",
+      "previous_native_readback": {
+        "window": [
+          1600,
+          900
+        ],
+        "scene_raster": [
+          1120,
+          630
+        ],
+        "whole_window_rgb_matches": 1428713,
+        "settler": {
+          "painted_pixels": 1381,
+          "matching_window_pixels": 1381,
+          "bounds_xyxy": [
+            779,
+            406,
+            833,
+            486
+          ]
+        },
+        "birch": {
+          "painted_pixels": 4438,
+          "matching_window_pixels": 4438,
+          "bounds_xyxy": [
+            739,
+            386,
+            849,
+            622
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 30392,
+          "matching_window_pixels": 30392,
+          "bounds_xyxy": [
+            561,
+            141,
+            778,
+            363
+          ]
+        }
+      },
+      "current_native_readback": {
+        "settler": {
+          "painted_pixels": 2245,
+          "matching_window_pixels": 2245,
+          "bounds_xyxy": [
+            779,
+            406,
+            833,
+            486
+          ]
+        },
+        "birch": {
+          "painted_pixels": 24073,
+          "matching_window_pixels": 24073,
+          "bounds_xyxy": [
+            791,
+            70,
+            946,
+            616
+          ]
+        },
+        "cabin": {
+          "painted_pixels": 55056,
+          "matching_window_pixels": 55056,
+          "bounds_xyxy": [
+            540,
+            100,
+            802,
+            399
+          ]
+        }
+      }
+    }
+  ]
+}

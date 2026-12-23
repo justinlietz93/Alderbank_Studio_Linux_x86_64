@@ -1,0 +1,68 @@
+[
+  {
+    "driver": "dummy",
+    "passed": [
+      "plain-start",
+      "first-action",
+      "resume",
+      "checkpoint-restore",
+      "relocated-resume",
+      "explicit-slot",
+      "legacy-resume",
+      "recover-damaged-autosave",
+      "block-second-writer",
+      "reopen-after-lock",
+      "invalid-slot",
+      "explicit-while-default-invalid",
+      "unwritable-install",
+      "unwritable-existing-slot"
+    ],
+    "protected": [
+      "HOME",
+      "XDG_DATA_HOME",
+      "XDG_CONFIG_HOME",
+      "XDG_STATE_HOME",
+      "XDG_CACHE_HOME",
+      "XDG_RUNTIME_DIR",
+      "launch working directory"
+    ],
+    "protected_events": 0,
+    "retained_user_changes": 0,
+    "default_slot": "<extracted package>/saves",
+    "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+    "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b"
+  },
+  {
+    "driver": "offscreen",
+    "passed": [
+      "plain-start",
+      "first-action",
+      "resume",
+      "checkpoint-restore",
+      "relocated-resume",
+      "explicit-slot",
+      "legacy-resume",
+      "recover-damaged-autosave",
+      "block-second-writer",
+      "reopen-after-lock",
+      "invalid-slot",
+      "explicit-while-default-invalid",
+      "unwritable-install",
+      "unwritable-existing-slot"
+    ],
+    "protected": [
+      "HOME",
+      "XDG_DATA_HOME",
+      "XDG_CONFIG_HOME",
+      "XDG_STATE_HOME",
+      "XDG_CACHE_HOME",
+      "XDG_RUNTIME_DIR",
+      "launch working directory"
+    ],
+    "protected_events": 0,
+    "retained_user_changes": 0,
+    "default_slot": "<extracted package>/saves",
+    "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+    "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b"
+  }
+]

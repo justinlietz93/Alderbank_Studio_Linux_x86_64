@@ -1,0 +1,109 @@
+make: Entering directory '/workspace/scratch/0d0126f55786/earthmire_scale/package/Earthmire/source'
+mkdir -p ../../../proofs/final-verify
+mkdir -p ../../../proofs/final-verify
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -ffile-prefix-map="/workspace/scratch/0d0126f55786/earthmire_scale/package/Earthmire/source"=. native/main.cpp native/landscape.cpp native/ui.cpp native/replay.cpp native/world.cpp native/persistence.cpp  -L../lib -Wl,-rpath-link,../lib -Wl,--build-id=sha1 -Wl,-rpath,'$ORIGIN/../lib' -l:libSDL2-2.0.so.0 -l:libjson-c.so.5 -o ../../../proofs/final-verify/earthmire
+cc -std=c11 -Os -ffreestanding -fno-stack-protector -fno-pie -no-pie -nostdlib -static -s -Wall -Wextra -Wl,--build-id=sha1 -Wl,-z,noexecstack native/launcher.c -o ../../../proofs/final-verify/Earthmire-launcher
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -ffile-prefix-map="/workspace/scratch/0d0126f55786/earthmire_scale/package/Earthmire/source"=. native/world.cpp native/persistence.cpp tests/rules-driver.cpp -L../lib -Wl,-rpath-link,../lib -Wl,-rpath,'$ORIGIN/../lib' -l:libjson-c.so.5 -o ../../../proofs/final-verify/rules-driver
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/roundtrip.cpp native/world.cpp native/persistence.cpp -L../lib -Wl,-rpath-link,../lib -Wl,-rpath,'$ORIGIN/../lib' -l:libjson-c.so.5 -o ../../../proofs/final-verify/roundtrip
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/native-camera.cpp native/landscape.cpp native/world.cpp -o ../../../proofs/final-verify/camera-check
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/native-heat.cpp native/world.cpp native/persistence.cpp -L../lib -Wl,-rpath-link,../lib -Wl,-rpath,'$ORIGIN/../lib' -l:libjson-c.so.5 -o ../../../proofs/final-verify/heat-check
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/visible-materials.cpp native/landscape.cpp native/world.cpp -o ../../../proofs/final-verify/visible-check
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/birch-size.cpp native/landscape.cpp native/world.cpp -o ../../../proofs/final-verify/birch-size
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/cabin-opening.cpp native/landscape.cpp native/world.cpp -o ../../../proofs/final-verify/cabin-opening
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/scale-visibility.cpp native/landscape.cpp native/world.cpp native/persistence.cpp -L../lib -Wl,-rpath-link,../lib -Wl,-rpath,'$ORIGIN/../lib' -l:libjson-c.so.5 -o ../../../proofs/final-verify/scale-visibility
+mkdir -p ../../../proofs/final-verify
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic tests/native-scale.cpp native/world.cpp native/persistence.cpp -L../lib -Wl,-rpath-link,../lib -Wl,-rpath,'$ORIGIN/../lib' -l:libjson-c.so.5 -o ../../../proofs/final-verify/scale-check
+node tests/native-parity.js "/workspace/scratch/0d0126f55786/earthmire_scale/proofs/final-verify/rules-driver"
+{
+  "freshReplay": {
+    "decisions": 94,
+    "turn": 82,
+    "revision": 67
+  },
+  "legacyReplay": {
+    "decisions": 19,
+    "turn": 14,
+    "revision": 12
+  },
+  "seedAudit": {
+    "tested": 1024,
+    "isolated": 0,
+    "unavailableFishing": 0,
+    "inaccessibleHomesteads": 0,
+    "minEast": 403,
+    "terrainDigest": 3271943742
+  }
+}
+node --test test-world.js
+✔ empty-handed to a settled cabin through normal actions (26.219359ms)
+✔ seed remains planted across save and cannot yield early (3.739706ms)
+✔ quality follows materials; exhausted trees regrow without a reload (1.025741ms)
+✔ paths cross a real ford and refuse deep river destinations (6.661709ms)
+✔ save rejects invalid terrain and disallows an incomplete version (1.046512ms)
+✔ two actors share depletion and cannot consume another actor’s inventory (2.354502ms)
+✔ a local interface only sees copies, and its action cannot substitute an actor (1.696946ms)
+✔ same initial state and command order reproduce the same saved state (0.531468ms)
+✔ a cold campfire survives the save; one branch relights it and enables cooking (2744.459388ms)
+✔ an exhausted settler can rest outdoors, build habits into the ground, and reload them (1.053713ms)
+✔ Alderbank is applied only at world creation; old v2 saves keep their entire country (1.877524ms)
+✔ a built cabin supplies its neighboring hearth through its shared shelves (17.234506ms)
+✔ shelf capacity, material quality and rejected transfers survive serialization (6.930446ms)
+✔ walking with timber costs extra effort once per four strides (0.396057ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2938.273314
+node tests/save-roundtrip.js "/workspace/scratch/0d0126f55786/earthmire_scale/proofs/final-verify/roundtrip"
+Native ⇄ JS legacy/current v2 payloads, complete 1080-tile grids, stable native re-encode: 13 passed. Malformed input rejections: 18 passed.
+../../../proofs/final-verify/camera-check
+137970 ground inversions and 75079 displayed-pixel picks after orbit, zoom and resize passed.
+584 held directions, equal cadence, tap and cancellation checks passed.
+../../../proofs/final-verify/heat-check
+Residual exposure after extinction and rest: 2/6. Relit stones: 4/6. Next stride: 6/6. Lifted one q12.5 roast.
+One direct contact and two weak contacts each roasted at tick 3. One weak contact roasted at tick 6. An expiring flame transferred the same dose across split and four-tick waits.
+An early lift, pack, cabin deposit, save/reopen and withdrawal retained two distinct fish and q12.5 heat progress; returning it to contact resumed at 4/6.
+../../../proofs/final-verify/visible-check
+1100x700 zoom 1.7 / distinct visible body 365 birch 10808 pixels
+900x640 zoom 1.7 / distinct visible body 305 birch 9055 pixels
+1100x700 zoom 11.5 / distinct visible body 25368 birch 24351 pixels
+900x640 zoom 11.5 / distinct visible body 21222 birch 20381 pixels
+Reeds at 13,16 / standing 2148 cut 396 pixels
+../../../proofs/final-verify/birch-size
+Mature birch 8,13 / height 10.364 m, bole diameter 0.368202 m, visible crown spans 3.4866–3.74351 m (12 headings); stump at same root.
+Young birch 6,14 / height 4.10594 m, bole diameter 0.123305 m, visible crown spans 1.28454–1.46804 m (12 headings); stump at same root.
+../../../proofs/final-verify/cabin-opening
+Face 0, zoom 1.700: measured aperture 1.028 m wide, 2.035 m above sill.
+Face 0, zoom 11.500: measured aperture 0.998 m wide, 2.050 m above sill.
+Face 1, zoom 1.700: measured aperture 0.991 m wide, 2.043 m above sill.
+Face 1, zoom 11.500: measured aperture 0.998 m wide, 2.048 m above sill.
+Face 2, zoom 1.700: measured aperture 1.028 m wide, 2.035 m above sill.
+Face 2, zoom 11.500: measured aperture 0.998 m wide, 2.050 m above sill.
+Face 3, zoom 1.700: measured aperture 0.991 m wide, 2.043 m above sill.
+Face 3, zoom 11.500: measured aperture 0.998 m wide, 2.048 m above sill.
+../../../proofs/final-verify/scale-visibility ../evidence/first-supper-world.json
+Standing in the launch grove: 16 heading/end-point pairs; minimum actual pickable body 98% of the isolated silhouette. All RGB frames identical with/without pick surface.
+Earned homestead exterior: 16 heading/end-point pairs; minimum actual pickable body 97% of the isolated silhouette. All RGB frames identical with/without pick surface.
+Inside earned cabin: 16 heading/end-point pairs; minimum actual pickable body 98% of the isolated silhouette. All RGB frames identical with/without pick surface.
+At 113.296 degrees an exposed point on the neighboring east wall selects the cabin at both zoom endpoints after resize.
+Mature crown yaw 17: 156635 visibly different and owned pixels with base 776 raster pixels below frame.
+Mature crown yaw 113: 161536 visibly different and owned pixels with base 776 raster pixels below frame.
+Mature crown yaw 243: 150515 visibly different and owned pixels with base 776 raster pixels below frame.
+../../../proofs/final-verify/scale-check ../evidence/earned-world.json ../evidence/first-supper-world.json
+Checked 4096 stems (3308 mature). Observed mature height 9.8013..12.7999 m, minimum swept lane clearance 0.1376 m, root-to-eave clearance 0.0745 m. Maximum standing-centre to bark 1.0512 m.
+House footprint 4.200 x 4.560 m; passage 1.000 x 2.050 m; wall 2.500 m, ridge 3.850 m; 0.520 m body width with 0.240 m each side, 0.300 m headroom.
+Existing two-home chokepoint kept east/west portals and 0.3600 m between wall faces; new construction on a single passage rejected without spending resources.
+Turn 51 v2 world: stood under roof, closed north/east walls, used south threshold, earned five branches, built adjacent hearth and reloaded. Wall distances N/E/S/W (hundredths of tile) 54547670 stable; shelves preserved.
+Turn 121 v2 world: stood under roof, closed north/east walls, used south threshold, earned five branches, built adjacent hearth and reloaded. Wall distances N/E/S/W (hundredths of tile) 54547670 stable; shelves preserved.
+make: Leaving directory '/workspace/scratch/0d0126f55786/earthmire_scale/package/Earthmire/source'

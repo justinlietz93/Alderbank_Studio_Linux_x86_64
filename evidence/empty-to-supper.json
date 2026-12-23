@@ -1,0 +1,85 @@
+{
+  "driver": "offscreen",
+  "launcher_sha256": "be444924679895506796c49de54d1d8c929329fd150611d28a15c54b4938919f",
+  "game_sha256": "716fec5caecee37ca0746e35ae95b9c2d9ac9a98635f89489bc222c8a62af86b",
+  "replay_sha256": "9455beadd3c1ea48757bcb49971d764c77315fa10302623bdf32e4d8013f5b83",
+  "start": "No world or inventory; default seed, 1100 x 720 window.",
+  "inputs": "Raw bark click, walk to the trunk, direct reedbed and water targets, drag to open a sightline, walk back to the fire, E to work, period to wait, F5 on the stones, click the settler and E to eat. Both captures read the submitted SDL renderer.",
+  "stages": [
+    "At Alderbank the birches give way to an open shelf above the river.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered branch \u00b7 q10.",
+    "Gathered reed \u00b7 q12.",
+    "Gathered reed \u00b7 q12.",
+    "Made Fishing pole \u00b7 q11.",
+    "A fish takes the line.",
+    "Built Campfire.",
+    "You lay a fish across the hearth stones.",
+    "You wait and listen.",
+    "You wait and listen.",
+    "You lift the roasted fish from the stones.",
+    "You eat roasted fish."
+  ],
+  "fish_on_stones": {
+    "tile": [
+      12,
+      14
+    ],
+    "world_tick": 25,
+    "fuel_until": 42,
+    "quality": 11,
+    "exposure": 2
+  },
+  "after_supper": {
+    "tick": 31,
+    "revision": 27,
+    "player": {
+      "x": 12,
+      "y": 15,
+      "energy": 100,
+      "stride": 3
+    },
+    "bag": {
+      "branch": [],
+      "cookedFish": [],
+      "fish": [],
+      "pole": [
+        11
+      ],
+      "reed": []
+    }
+  },
+  "checkpoint_sha256": "b82ff7ccd3702dec46cfb3dcfff6ab3e17667dfdc05bc91b454e4c7c03efcf1e",
+  "final_save_sha256": "ebcc6ef2d88663b54f59642512dee7b1f46531d9ae732404691932f8e592e333",
+  "reopen_match": true,
+  "protected_directories_empty": [
+    "HOME",
+    "XDG_CONFIG_HOME",
+    "XDG_DATA_HOME",
+    "XDG_CACHE_HOME",
+    "XDG_STATE_HOME",
+    "XDG_RUNTIME_DIR"
+  ],
+  "frames": {
+    "fish-on-stones.png": {
+      "size": [
+        1100,
+        720
+      ],
+      "rgb_sha256": "5167d02d7083890d78d2ae81afffa58099724a60519d85d34673169bdb31a87e",
+      "png_sha256": "dd7304bc90fb38fb9230575ac81a1db2f664ffc02796339638f1db7660f580e8"
+    },
+    "supper.png": {
+      "size": [
+        1100,
+        720
+      ],
+      "rgb_sha256": "95c4e65a128b4fb0ac9158ab86704483e7f7850f963712f70f195ac898038e3d",
+      "png_sha256": "efe8108ff8c290a4fe319b215e482c742d499a2e0bf7030ce667695bf25d137f"
+    }
+  }
+}
