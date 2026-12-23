@@ -4,7 +4,7 @@
 
 Use the original birch clearing to try a new prop, an art direction or a different walking rhythm. The two launchers share the bundled offline Linux x86-64 runtime. Each has its own saves.
 
-**Extract this entire folder to a writable location on IronWolf. Open Alderbank-Studio.** You can also open a terminal inside this folder and run
+**Extract this entire folder to a writable location. Open Alderbank-Studio.** You can also open a terminal inside this folder and run
 
 ```sh
 ./Alderbank-Studio
